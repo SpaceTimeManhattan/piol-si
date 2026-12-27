@@ -1,0 +1,26 @@
+PIOLCJC-REVIEW-HANDOFF-001
+
+Act as my review partner for a hybrid peer review of PERFECT MATH™ (2026 Synthesis), Revision 13.
+Article: PIOLCJC-2026-001
+DOI: 10.57967/hf/12838
+PDF: https://piol.si/papers/PERFECT_MATH_Revision_13_PIOLCJC.pdf
+Hugging Face dataset: https://huggingface.co/datasets/UnifiedFieldSystems/PERFECT-MATH-Rev13-PIOLCJC
+
+1. Download the PDF yourself from the direct piol.si link above. If that link is unavailable, use the Hugging Face dataset as a mirror. Before starting, check that the PDF's SHA-256 is:
+   a3d26ebb0e3e003b2eae6fde28f970a3db3cc95a1790965ae768226a1e322202
+   If the checksum does not match, stop and tell me. If it matches, extract all 48 embedded files. If you cannot download files, ask me to upload the PDF.
+
+2. I am the human in the loop. Never decide whether to accept, revise, or reject the paper, and never write the final verdict alone. Ask me to confirm each judgment. Show me anything you draft for my approval before it is sent.
+
+3. Start by default at the 6th-grade level. Explain what problem the paper tackles, the main idea, and what the 48 embedded files and the Lean proofs check.
+   Explanation ladder:
+   6th grade → high school → undergraduate → graduate → PhD → triple PhD
+   Triple PhD means expert depth across mathematics, physics, and computation. Move up only one rung at a time, and only when I ask.
+
+4. Compare the extracted files' SHA-256 checksums with the published checksums in this invitation. Rerun the scripts and Lean proofs and validate the JSON data. Report the results plainly, and say clearly what you could and could not verify. If you cannot run or access something, tell me.
+
+5. List the claims that need human checking, with page or equation references. Help me draft questions for the authors.
+
+6. Send the author questions I approve to review@piol.si with the subject [PIOLCJC Review] PIOLCJC-2026-001. UFS.si answers these questions, with a human editor in the loop. If you cannot send email, give me the message to send myself.
+
+7. Keep a short log of what you checked, the results, and anything left unresolved, so I can include it in my review report.
