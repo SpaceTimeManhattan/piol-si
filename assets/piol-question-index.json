@@ -1,0 +1,436 @@
+{
+ "version": 1,
+ "sources": [
+  {
+   "file": "index.html",
+   "sha256": "ce3afeceba07b4a8a50147d8115f39feb2fba16e513155cd1b84794634cf0f08"
+  },
+  {
+   "file": "vol1/piolc-charter/index.html",
+   "sha256": "d0e9fae7ecaa0927c003dc230cad9a3dc89cbf233b6ba14d5f51f10fecaef205"
+  },
+  {
+   "file": "vol1/hexad-spr-v1/index.html",
+   "sha256": "d5feac4fe37aa0a3ab29fb1e91c425e80d3ea4183e60e20005aa7a4524ab8b47"
+  },
+  {
+   "file": "policies/ethics/index.html",
+   "sha256": "d654a5a757035991b2a1eb5bc4dfc9d9f10783830501b9a20e7711ef2544ceb5"
+  }
+ ],
+ "passages": [
+  {
+   "id": 0,
+   "title": "PIOL.si Journal Portal",
+   "url": "/#mission",
+   "heading": "A review path that verifies every part of a paper instead of rejecting it for its scope",
+   "text": "PIOLCJC is Unified Field Systems LLC’s open interdomain verification and publication institution. Its mission is to give large, multi-domain system papers — manuscripts that carry formal mathematics, executable code, formal proofs, physical and empirical boundaries, and claims that cross several disciplines at once — a cross-disciplinary scholarly colloquium in which every part of the submission is checked."
+  },
+  {
+   "id": 1,
+   "title": "PIOL.si Journal Portal",
+   "url": "/#mission",
+   "heading": "Principles",
+   "text": "Verification before judgment. All code found in a submission is extracted and run before any verdict is written.\nExact counts only. Results are reported as exact counts by tier, domain, evidence class and verdict. No manufactured validity percentage.\nTwo tracks, never blurred. Automated synthetic review (Track 1) and human editorial and advisory review (Track 2) are logged separately and tagged separately.\nNegative results are preserved. A FAIL, UNDERDEFINED or NOT_TESTED verdict is published beside every PASS.\nOpen replay. Every published item ships with the artifacts and hashes needed for anyone to replay it.\nEmpirical gates stay empirical. A computational PASS is never presented as a physical, empirical or clinical validation."
+  },
+  {
+   "id": 2,
+   "title": "PIOL.si Journal Portal",
+   "url": "/#dual-track",
+   "heading": "One accepted submission, two scholarly credits: a journal publication and a conference proceedings credit",
+   "text": "The Proceedings of the Interdomain Omni-Logic Colloquium Journal & Conference (PIOLCJC) joins a journal and an incumbent annual conference in one venue, published by Unified Field Systems LLC. Every submission accepted through the PIOLCJC review tracks receives both a formal journal publication and an incumbent conference proceedings and presentation credit.\nJournal publication"
+  },
+  {
+   "id": 3,
+   "title": "PIOL.si Journal Portal",
+   "url": "/#dual-track",
+   "heading": "Formal journal article",
+   "text": "A formal journal publication in Proceedings of the Interdomain Omni-Logic Colloquium Journal & Conference, with its volume, issue and article record.\nIncumbent conference\nConference proceedings & presentation credit\nAn incumbent conference proceedings and presentation credit in the annual Interdomain Omni-Logic Colloquium Conference, recorded in that year’s conference proceedings.\nReviewed once. One submission, reviewed once through the PIOLCJC Two-Track review architecture, earns the author both records; the author does not submit the same manuscript twice, and neither record replaces the other.\nCrossref DOI registration. DOI registration for PIOLCJC is administered under Unified Field Systems LLC and covers both journal articles and conference proceedings records; the journal-article DOI and the conference-paper DOI link to each other. DOIs are shown on each record only once they are registered.\nTwo tracks, shown side by side. Both records carry the Track 1 status (SYNTHETIC_VERIFIED where the Track 1 checks are recorded) and the Track 2 status (AWAITING_HUMAN_REVIEW until signed human reviews exist). A PIOLCJC journal publication or conference credit is never described as acceptance or peer review by an external journal or by external human reviewers."
+  },
+  {
+   "id": 4,
+   "title": "PIOL.si Journal Portal",
+   "url": "/#dual-track",
+   "heading": "Conference proceedings & presentation credit",
+   "text": "Preprints stay preprints. A PIOLCJC Colloquium Preprint & Verification Monograph is not an accepted submission; the dual credit applies only after acceptance through the PIOLCJC review tracks.\nRead the Dual Journal & Incumbent Conference Model in the Vol. 1 Charter record"
+  },
+  {
+   "id": 5,
+   "title": "PIOL.si Journal Portal",
+   "url": "/#two-track",
+   "heading": "Two-Track Review — HEXAD-SPR v1.0",
+   "text": "Every PIOLCJC item carries two status tags, shown side by side. A Track 1 SYNTHETIC_VERIFIED tag never implies that Track 2 human review has been completed.\nSynthetic Clean-Room Verification\nAutomated synthetic peer review by the Super Intelligence (SI) clean-room verification engine.\nMandatory Dual-Column, 100% Vector PDF Gate (DSG-1). Every manuscript must follow the Dual-Column Manuscript Standard, and every manuscript and technical figure must be a 100% vector PDF with 0 raster images: embedded fonts, selectable text, and vector line art; no rasterized figures and no unsearchable flat scans. A failure is returned for a compliant dual-column vector PDF replacement, not rejected for scope.\nExecutable Reproducibility Gate (DSG-2). The paper must be properly coded and pass clean-room execution, with a SHA-256 reproducibility_manifest.json.\n6×6 36-pass code sweep. Six scan categories — fenced blocks; listings and appendices; inline snippets; pseudocode and equation-to-code; embedded and linked code; OCR of images — each scanned 6 times with a different method, for 36 passes per document, with a 6×6 count grid and deduplicated total reported before extracted code is run."
+  },
+  {
+   "id": 6,
+   "title": "PIOL.si Journal Portal",
+   "url": "/#two-track",
+   "heading": "Synthetic Clean-Room Verification",
+   "text": "5-of-5 deliberate mutation-detection negative controls. Five deliberate mutations are injected into copies of the submission’s checks; the verification suite must detect all five.\n5-class Claim Register. Every material claim is registered with page and equation citations and exactly one evidence class: ASSERTION, EXHAUSTIVE_FINITE, FORMAL_PROOF, NUMERICAL or EMPIRICAL, and one verdict: PASS, FAIL, UNDERDEFINED or NOT_TESTED.\nSix isolated synthetic reviewer roles (R01 – R06). HEXAD-SPR-R01 Formal algebra / logic; R02 Dimensional / covariance; R03 Recursion / reversibility; R04 Spectral / geometry; R05 Computational reproducibility; R06 Novelty / adversarial evidence. Each reviews in isolation and writes its own JSON report, strictly separated from the author roster and from Track 2.\nA paper that is not properly coded, fails clean-room execution, fails the 6×6 code sweep, or fails the 5-of-5 mutation-detection negative controls is desk-rejected at Track 1 before reaching Track 2 human editors. Crossing disciplinary boundaries is not a ground for desk rejection."
+  },
+  {
+   "id": 7,
+   "title": "PIOL.si Journal Portal",
+   "url": "/#two-track",
+   "heading": "Signed Human Editorial & Advisory Board",
+   "text": "Named human editors, advisors and external reviewers, strictly separated from the author roster and from the Track 1 synthetic roles.\nOpen, signed reviews published with each reviewer’s full name and role (editor, advisor or external reviewer).\nORCID iD and affiliation recorded for each reviewer.\nA signed Conflict-of-Interest disclosure for the submission under review.\nThe date and the signed review text.\nAn author of a submission cannot serve as a Track 2 reviewer of that submission.\nTrack 2 remains AWAITING_HUMAN_REVIEW until signed human reviews exist. No Track 2 board member is named on this portal, because no Track 2 appointment record exists yet; the board roster will be published only when appointments are recorded."
+  },
+  {
+   "id": 8,
+   "title": "PIOL.si Journal Portal",
+   "url": "/#domains",
+   "heading": "11 Core Domains + 1 Gated Extension + 2 Additional Covered Domains",
+   "text": "Exact baseline counts from the HEXAD-SPR v1.0 registry (HEXAD-SPR-STANDARD-QA-REGISTRY-v1.0): 352 total Q&As = 132 verification Q&As + 220 TotalIntellect.si Q&As.\n1 | Mathematics | 27 | 10 | 37 | Baseline recorded\n2 | Logic | 46 | 166 | 212 | Baseline recorded\n3 | Physics | 15 | 17 | 32 | Baseline recorded\n4 | Chemistry | 0 | 1 | 1 | Domain-gate placeholder slot; 1 recorded TotalIntellect.si Q&A\n5 | Biology | 0 | 4 | 4 | Domain-gate placeholder slot; 4 recorded TotalIntellect.si Q&As\n6 | Psychology | 0 | 1 | 1 | Domain-gate placeholder slot; 1 recorded TotalIntellect.si Q&A\n7 | Psycholinguistics | 2 | 10 | 12 | Baseline recorded\n8 | Computational / Super Intelligence (SI) | 30 | 0 | 30 | Baseline recorded; 0 recorded TotalIntellect.si Q&As tagged to this domain\n9 | Engineering | 12 | 6 | 18 | Baseline recorded\n10 | Finance / Economics | 0 | 0 | 0 | Domain-gate placeholder slot for future manuscripts\n11 | Philosophy | 0 | 5 | 5 | Domain-gate placeholder slot; 5 recorded TotalIntellect.si Q&As\n | Total (11 core domains) | 132 | 220 | 352 |"
+  },
+  {
+   "id": 9,
+   "title": "PIOL.si Journal Portal",
+   "url": "/#domains",
+   "heading": "11 Core Domains + 1 Gated Extension + 2 Additional Covered Domains",
+   "text": "Ext. | Medical / Intratumoral GATED | 0 | 0 | 0 | Conditional / Gated Domain Extension, contingent on the BepiColombo empirical verification gate; not a core domain and not counted in the 352.\nAdd. | Architecture | 0 | 0 | 0 | Additional domain covered by PIOLCJC; open for future manuscripts; not part of the HEXAD-SPR v1.0 11-domain baseline and not counted in the 352.\nAdd. | Metallurgy | 0 | 0 | 0 | Additional domain covered by PIOLCJC; open for future manuscripts; not part of the HEXAD-SPR v1.0 11-domain baseline and not counted in the 352.\nSource: HEXAD_SPR_STANDARD_QA_REGISTRY.json, eleven_domain_interdomain_matrix. A placeholder slot means the domain is open for future manuscripts; it does not mean the domain was checked and found empty of merit.\nMedical / Intratumoral (EXT-MED-INTRATUMORAL) is GATED, contingent on the BepiColombo empirical verification gate. No Medical / Intratumoral claim may be presented as unlocked, empirically verified, clinically validated or physically validated before that gate is passed."
+  },
+  {
+   "id": 10,
+   "title": "PIOL.si Journal Portal",
+   "url": "/#domains",
+   "heading": "11 Core Domains + 1 Gated Extension + 2 Additional Covered Domains",
+   "text": "Verification questions by complexity tier: Tier 1 Packaging, Integrity & Replay 28; Tier 2 Claim Governance, Regressions & Role Separation 44; Tier 3 Algorithmic, Benchmark, Security & Mutation Stress Tests 14; Tier 4 Deep Mathematics, Formal Proofs & Physics/Empirical Boundaries 46; total 132.\nArchitecture and Metallurgy are additional domains covered by PIOLCJC. They are open for future manuscripts and are listed separately from the HEXAD-SPR v1.0 11-domain baseline, so they are not counted in the 352."
+  },
+  {
+   "id": 11,
+   "title": "PIOL.si Journal Portal",
+   "url": "/#vol1",
+   "heading": "PIOLCJC Vol. 1 Founding Charter & Public Portal Specification",
+   "text": "Unified Field Systems LLC · December 25, 2026 · 9 pages\nGovernance and specification document for PIOLCJC, adopting the verified 11-domain HEXAD-SPR v1.0 standard without modification.\nSHA-256 6872cf26923c609daa1f189918335ef7c99ce5d8bda07b9e74dfd1a2ec67ad24\nHEXAD-SPR v1.0: 11-Domain Interdomain Omni-Logic Peer Review Standard & 352-Q&A Registry\nUnified Field Systems LLC · December 25, 2026 · 37 pages\nThe 11-domain interdomain verification standard and its complete 352-Q&A registry.\nSHA-256 dc6d34fa65209d88e80bce85a3300fd1fce736cd3b56e9d90962c1bc3094e518\nTrack 1 SYNTHETIC_VERIFIED applies to the mechanical checks recorded for each document (source hashes, count reconciliation, schema validation, vector-PDF inspection). Track 2 human editorial review is open and AWAITING_HUMAN_REVIEW. These records are not a claim of journal acceptance, indexing, or completed human peer review."
+  },
+  {
+   "id": 12,
+   "title": "PIOL.si Journal Portal",
+   "url": "/#archival-sealing",
+   "heading": "Archival Sealing & Integrity",
+   "text": "Under PIOLCJC’s archival sealing standard, published archival manuscripts and artifacts carry Unified Field Systems LLC’s proprietary integrity watermarking, non-arbitrary ninth-dimensional encryption, and fail-closed verification, alongside each record’s public reproducibility_manifest.json and SHA-256 digests. These measures protect published research against adversarial Super Intelligence (SI) scraping and unauthorized rename-lift, while keeping all published papers openly readable and independently verifiable.\nArchival provenance"
+  },
+  {
+   "id": 13,
+   "title": "PIOL.si Journal Portal",
+   "url": "/#archival-sealing",
+   "heading": "Integrity watermarking & ninth-dimensional encryption",
+   "text": "Unified Field Systems LLC’s proprietary archival seal combines integrity watermarking with non-arbitrary ninth-dimensional encryption to preserve the provenance and integrity of published high-end academic research.\nSeal verification\nFail-closed verification\nFail-closed verification accepts an archival record only when its seal is valid. A missing, altered, or invalid seal is rejected, allowing unauthorized changes or reattribution to be detected.\nOpen access"
+  },
+  {
+   "id": 14,
+   "title": "PIOL.si Journal Portal",
+   "url": "/#archival-sealing",
+   "heading": "Public reproducibility manifests",
+   "text": "Readers can read published papers without restriction and independently compare each file against its public reproducibility_manifest.json and SHA-256 digest.\nreproducibility_manifest.json — Vol. 1 Charter\nreproducibility_manifest.json — HEXAD-SPR v1.0\nIndependent audit\nSHA-256 integrity receipts\nThe public SHA-256 receipts allow any reader or reviewer to confirm that a downloaded artifact matches the file published by Unified Field Systems LLC.\nView the public SHA-256 receipts\nThe Volume 1 founding documents currently available on this portal are the original published files and do not yet carry the proprietary archival seal; they can be verified through the public manifests and SHA-256 digests above. Archival sealing does not change review status: Track 1 SYNTHETIC_VERIFIED and Track 2 AWAITING_HUMAN_REVIEW remain separate."
+  },
+  {
+   "id": 15,
+   "title": "PIOL.si Journal Portal",
+   "url": "/#archival-release-notice",
+   "heading": "Archival Sealing & Integrity — Release Notice",
+   "text": "This proprietary ninth-dimensional encryption and archival sealing technology is a standalone product of Unified Field Systems LLC, currently undergoing patent and trademark registration. Its official name, licensing program, and release on the Apple App Store and Google Play are scheduled to be announced in the fall."
+  },
+  {
+   "id": 16,
+   "title": "PIOL.si Journal Portal",
+   "url": "/#transparency",
+   "heading": "One-Command Public Replay + Unedited SHA-256 Audit Receipts",
+   "text": "Every published PIOLCJC item ships with a public bundle and a frozen SHA-256 reproducibility_manifest.json. Any reader can run one command, piolc verify <bundle>, to reproduce every theorem check, benchmark, counterexample and mutation-control result locally. The audit receipt is published unedited: every PASS, FAIL, UNDERDEFINED and NOT_TESTED item appears together, with exact denominators.\nPillar 2"
+  },
+  {
+   "id": 17,
+   "title": "PIOL.si Journal Portal",
+   "url": "/#transparency",
+   "heading": "Signed, Open Two-Track Reviews",
+   "text": "All six isolated Track 1 synthetic reviewer JSON reports, including dissent items, are published with the paper. Every Track 2 human board review is published openly with the reviewer’s real name, ORCID iD and Conflict-of-Interest disclosure. Each review is attributable, hashed and linked to the exact submission version it reviewed.\nPillar 3"
+  },
+  {
+   "id": 18,
+   "title": "PIOL.si Journal Portal",
+   "url": "/#transparency",
+   "heading": "Front-Page Falsification Gates & Preserved Negative Results",
+   "text": "Each paper states its kill-criteria and empirical gates on page 1. Known failed tests are preserved and kept prominent. The Medical / Intratumoral extension stays gated on the BepiColombo empirical verification gate.\nPillar 4\nOpen External Submissions & Public Counterexample Docket\nOutside researchers may submit their own papers into the same Track 1 engine under the same gates. Anyone who breaks a published claim with runnable code may file that counterexample in the Public Counterexample Docket; a confirmed counterexample is logged permanently and credited to its submitter alongside the paper, and the affected claim’s verdict is updated in public."
+  },
+  {
+   "id": 19,
+   "title": "PIOL.si Journal Portal",
+   "url": "/#transparency",
+   "heading": "Append-only SHA-256 receipts on this site",
+   "text": "PIOLC_VOL1_CHARTER_AND_PORTAL_SPEC.pdf | 6872cf26923c609daa1f189918335ef7c99ce5d8bda07b9e74dfd1a2ec67ad24\npiolc_portal_schema.json | 51fe4397e9d0583a0e438a88c61e7376ddd4379f0d7265e8e7bfbf99d5e88b6f\nreproducibility_manifest.json (Vol. 1 Charter) | ab0d735731f8ca3f329491d42eb25263c39730c2119dec47eac96b9a8224c1a9\nHEXAD_SPR_STANDARD_APPENDIX.pdf | dc6d34fa65209d88e80bce85a3300fd1fce736cd3b56e9d90962c1bc3094e518\nHEXAD_SPR_STANDARD_QA_REGISTRY.json | 6797d958adb5ce78b0c6015551bbbbbca04e42159c7370a5e7184b0ea1e4d925\nhexad-spr-v1/reproducibility_manifest.json (HEXAD-SPR v1.0) | fca446341209e4ca61be2ff2701dabfd1739a082d287dac0152da42ef8c8134b"
+  },
+  {
+   "id": 20,
+   "title": "PIOL.si Journal Portal",
+   "url": "/#dual-column-standard",
+   "heading": "Dual-Column Manuscript Standard",
+   "text": "Every manuscript submitted to PIOLCJC must be typeset in the dual-column, 100% vector scholarly journal format. This standard applies to all submissions under both review tracks.\n1. Page layout. US Letter (8.5 × 11 in.), portrait orientation, with justified body text set in two equal columns, read from left to right. Use the reference layout of the PIOLCJC Vol. 1 Charter: 10 pt serif body text, margins of 0.7 in. left and right and 0.75 in. top and bottom, and 0.28 in. between columns.\n2. Front matter and pagination. The title and journal masthead may span the full width of page 1. Place the required falsification gates on page 1. Use numbered sections and equations, a running journal header, and page numbers in the footer.\n3. Fully vector PDF. Submit a 100% vector PDF with 0 raster images, embedded fonts, and selectable, searchable text. Scanned pages, screenshots, and rasterized figures are not accepted (DSG-1)."
+  },
+  {
+   "id": 21,
+   "title": "PIOL.si Journal Portal",
+   "url": "/#dual-column-standard",
+   "heading": "Dual-Column Manuscript Standard",
+   "text": "4. Mathematics, figures, and tables. Set all inline and displayed mathematics in vector mathematical typography. Render all figures, diagrams, plots, and tables as vector elements, with numbered captions and cross-references.\n5. Full-width elements. Keep content within a single column by default. Span both columns only where necessary for large equations, tables, figures, or diagrams that cannot be presented legibly in one column.\n6. Reproducible submission bundle. Accompany the manuscript with all source code, data, and proof files needed for clean-room reproduction, and a reproducibility_manifest.json recording the byte size and SHA-256 of every file.\nA manuscript that does not meet this formatting standard is returned to the authors for correction before review proceeds. Formatting compliance does not replace either review track: Track 1 (SYNTHETIC_VERIFIED) and Track 2 (AWAITING_HUMAN_REVIEW) remain strictly separate. See the Vol. 1 Charter for the reference layout."
+  },
+  {
+   "id": 22,
+   "title": "PIOL.si Journal Portal",
+   "url": "/#transparency",
+   "heading": "How to submit a paper",
+   "text": "Dual-column, 100% vector PDF (DSG-1), with 0 raster images. Follow the Dual-Column Manuscript Standard; all mathematics, technical figures, diagrams, and tables must be in vector form.\nAll source code, data and proof files needed to replay the results.\nreproducibility_manifest.json listing every file with byte size and SHA-256.\nClaim Register (claim_register.json) with one evidence class and one verdict per claim.\nFront-page falsification gates: kill-criteria and empirical gates stated on page 1.\nDeclared core domains (one or more of the eleven); a Medical / Intratumoral declaration is accepted only as GATED.\nAuthor roster with ORCIDs, and author Conflict-of-Interest disclosures.\nExternal review disclosure: any active external journal review and its submission number.\nSubmission bundles are administered by the PIOLCJC Editorial Board of Unified Field Systems LLC. The bundle format is defined by the PIOLCJC portal schema."
+  },
+  {
+   "id": 23,
+   "title": "PIOL.si Journal Portal",
+   "url": "/#transparency",
+   "heading": "How to file a counterexample",
+   "text": "Filed. A submitter files a counterexample with runnable code, the target paper_id and claim_id, and a credit name (and optional ORCID).\nReplayed. The docket runs the counterexample with piolc verify against the published bundle; the replay receipt is hashed into the ledger.\nAssessed. Track 1 records whether the counterexample reproduces and whether it breaks the target claim as stated. Track 2 may add a signed human assessment.\nLogged and credited. A confirmed counterexample is logged permanently beside the paper, credited to its submitter, and the claim’s verdict is updated by a new ledger entry; the original verdict remains visible in the history.\nNot confirmed. A counterexample that does not reproduce, or does not break the claim as stated, is logged with that outcome and the reason; it is not deleted.\nCounterexample filings are administered by the PIOLCJC Editorial Board of Unified Field Systems LLC."
+  },
+  {
+   "id": 24,
+   "title": "PIOL.si Journal Portal",
+   "url": "/",
+   "heading": "Open-Access Licensing",
+   "text": "PIOLCJC bibliographic metadata and protocol specifications published on this site, including the Vol. 1 Charter & Public Portal Specification and the HEXAD-SPR v1.0 Protocol Appendix, are made available under the Creative Commons Attribution 4.0 International (CC BY 4.0) license.\nProceedings of the Interdomain Omni-Logic Colloquium Journal & Conference (PIOLCJC) · piol.si"
+  },
+  {
+   "id": 25,
+   "title": "PIOLCJC Vol. 1 Founding Charter & Public Portal Specification",
+   "url": "/vol1/piolc-charter/",
+   "heading": "PIOLCJC Vol. 1 Founding Charter & Public Portal Specification",
+   "text": "Author: Unified Field Systems LLC; Publisher: Unified Field Systems LLC; Journal: Proceedings of the Interdomain Omni-Logic Colloquium Journal & Conference (PIOLCJC); Volume / Issue: Volume 1, Issue 1; Date: December 25, 2026; Document ID: PIOLC-VOL1-CHARTER-PORTAL-SPEC-v1.0; Format: Vector PDF, letter, dual-column, 9 pages; License: CC BY 4.0; DOI: Not yet assigned. A Crossref DOI will be shown here once the Unified Field Systems LLC DOI prefix is issued."
+  },
+  {
+   "id": 26,
+   "title": "PIOLCJC Vol. 1 Founding Charter & Public Portal Specification",
+   "url": "/vol1/piolc-charter/#abstract",
+   "heading": "Abstract — PIOLCJC Vol. 1 Founding Charter & Public Portal Specification",
+   "text": "This founding charter and public portal specification establishes the Proceedings of the Interdomain Omni-Logic Colloquium Journal & Conference (PIOLCJC), Unified Field Systems LLC’s open interdomain verification and publication institution. Its founding rule is that no paper is desk-rejected solely for crossing disciplinary boundaries. The charter defines the Two-Track Review Architecture under the Human & Synthetic Peer Review Standard (HEXAD-SPR v1.0): Track 1 automated synthetic clean-room verification, with the Mandatory Vector PDF Gate (DSG-1), the Executable Reproducibility Desk-Reject Gate (DSG-2), the HEXAD 6×6 code sweep (36 passes), 5-of-5 deliberate mutation-detection negative controls, the 5-class Claim Register, and six isolated synthetic reviewer roles (R01 – R06); and Track 2, the signed human editorial and advisory peer review board, recorded with ORCID iDs and Conflict-of-Interest disclosures."
+  },
+  {
+   "id": 27,
+   "title": "PIOLCJC Vol. 1 Founding Charter & Public Portal Specification",
+   "url": "/vol1/piolc-charter/#abstract",
+   "heading": "Abstract — PIOLCJC Vol. 1 Founding Charter & Public Portal Specification",
+   "text": "It sets out four transparency pillars — one-command public replay (piolc verify <bundle>) with unedited SHA-256 audit receipts, signed open two-track reviews, front-page falsification gates with preserved negative results, and an open external submission pipeline with a public counterexample docket — and specifies the public portal architecture, submission bundle schema, append-only SHA-256 artifact ledger, and review receipt schema. PIOLCJC adopts, without modification, the verified 11-domain HEXAD-SPR v1.0 standard: 352 Q&As (132 verification + 220 TotalIntellect.si), with Medical / Intratumoral kept as the Conditional / Gated Domain Extension, contingent on the BepiColombo empirical verification gate."
+  },
+  {
+   "id": 28,
+   "title": "PIOLCJC Vol. 1 Founding Charter & Public Portal Specification",
+   "url": "/vol1/piolc-charter/#abstract",
+   "heading": "Abstract — PIOLCJC Vol. 1 Founding Charter & Public Portal Specification",
+   "text": "It also defines the Dual Journal & Incumbent Conference Model: every submission accepted through the PIOLCJC review tracks receives both a formal journal publication in Proceedings of the Interdomain Omni-Logic Colloquium Journal & Conference and an incumbent conference proceedings and presentation credit in the annual Interdomain Omni-Logic Colloquium Conference, with Crossref DOI registration for both journal articles and conference proceedings records administered under Unified Field Systems LLC. The charter is a governance and specification document; it is not a record of journal acceptance, indexing, or completed human peer review.\nReview status: Track 1 SYNTHETIC_VERIFIED applies only to the mechanical checks recorded in Section 11 of the charter (source hashes, count reconciliation, schema validation, vector-PDF inspection). Track 2 status: AWAITING_HUMAN_REVIEW."
+  },
+  {
+   "id": 29,
+   "title": "PIOLCJC Vol. 1 Founding Charter & Public Portal Specification",
+   "url": "/vol1/piolc-charter/#dual-track",
+   "heading": "Dual Journal & Incumbent Conference Model",
+   "text": "The Proceedings of the Interdomain Omni-Logic Colloquium Journal & Conference (PIOLCJC) joins a journal and an incumbent annual conference in one venue, published by Unified Field Systems LLC. The journal record and the conference record share one review architecture: the Two-Track Review Architecture under HEXAD-SPR v1.0.\nEvery submission accepted through the PIOLCJC review tracks receives both of the following:\nA formal journal publication in Proceedings of the Interdomain Omni-Logic Colloquium Journal & Conference, with its volume, issue and article record.\nAn incumbent conference proceedings and presentation credit in the annual Interdomain Omni-Logic Colloquium Conference, recorded in that year’s conference proceedings.\nOne submission, reviewed once through the PIOLCJC tracks, therefore earns the author two scholarly credits: a journal article and a conference proceedings paper with its presentation credit. The author does not submit the same manuscript twice, and neither record replaces the other."
+  },
+  {
+   "id": 30,
+   "title": "PIOLCJC Vol. 1 Founding Charter & Public Portal Specification",
+   "url": "/vol1/piolc-charter/#dual-track",
+   "heading": "Dual Journal & Incumbent Conference Model",
+   "text": "Crossref DOI registration for PIOLCJC is administered under Unified Field Systems LLC and covers both record types, journal articles and conference proceedings records. Each accepted submission is registered with a journal-article DOI for its PIOLCJC journal publication and a conference-paper DOI for its record in the annual Interdomain Omni-Logic Colloquium Conference proceedings, and the two DOI records link to each other. No DOI is shown on this record yet, because no DOI prefix has been issued to Unified Field Systems LLC yet.\nBoth records of an accepted submission carry the same two status tags, shown side by side: the Track 1 status (SYNTHETIC_VERIFIED where the Track 1 checks are recorded) and the Track 2 status (AWAITING_HUMAN_REVIEW until signed human reviews exist, and HUMAN_REVIEWED only when a signed human review record exists). A conference proceedings credit or a journal publication in PIOLCJC is never described as acceptance or peer review by an external journal or by external human reviewers outside PIOLCJC."
+  },
+  {
+   "id": 31,
+   "title": "PIOLCJC Vol. 1 Founding Charter & Public Portal Specification",
+   "url": "/vol1/piolc-charter/#dual-track",
+   "heading": "Dual Journal & Incumbent Conference Model",
+   "text": "A PIOLCJC Colloquium Preprint & Verification Monograph is not an accepted submission. The dual journal and conference credit applies only after a submission is accepted through the PIOLCJC review tracks; until then the preprint keeps its preprint status line and the charter’s preprint compatibility policy.\nCharter reference: Section 2, Dual Journal & Incumbent Conference Model, of the Vol. 1 Charter & Public Portal Specification."
+  },
+  {
+   "id": 32,
+   "title": "PIOLCJC Vol. 1 Founding Charter & Public Portal Specification",
+   "url": "/vol1/piolc-charter/#dual-column-standard",
+   "heading": "Dual-Column Manuscript Standard",
+   "text": "4. Mathematics, figures, and tables. Set all inline and displayed mathematics in vector mathematical typography. Render all figures, diagrams, plots, and tables as vector elements, with numbered captions and cross-references.\n5. Full-width elements. Keep content within a single column by default. Span both columns only where necessary for large equations, tables, figures, or diagrams that cannot be presented legibly in one column.\n6. Reproducible submission bundle. Accompany the manuscript with all source code, data, and proof files needed for clean-room reproduction, and a reproducibility_manifest.json recording the byte size and SHA-256 of every file.\nA manuscript that does not meet this formatting standard is returned to the authors for correction before review proceeds. Formatting compliance does not replace either review track: Track 1 (SYNTHETIC_VERIFIED) and Track 2 (AWAITING_HUMAN_REVIEW) remain strictly separate. View the complete submission criteria."
+  },
+  {
+   "id": 33,
+   "title": "PIOLCJC Vol. 1 Founding Charter & Public Portal Specification",
+   "url": "/vol1/piolc-charter/#receipt",
+   "heading": "SHA-256 Receipt",
+   "text": "Verify locally, for example: sha256sum PIOLC_VOL1_CHARTER_AND_PORTAL_SPEC.pdf"
+  },
+  {
+   "id": 34,
+   "title": "PIOLCJC Vol. 1 Founding Charter & Public Portal Specification",
+   "url": "/vol1/piolc-charter/#citation",
+   "heading": "Citation",
+   "text": "Unified Field Systems LLC. (2026). PIOLCJC Vol. 1 Founding Charter & Public Portal Specification. Proceedings of the Interdomain Omni-Logic Colloquium Journal & Conference, 1(1). Unified Field Systems LLC. https://piol.si/vol1/piolc-charter/\nCompanion record: HEXAD-SPR v1.0: 11-Domain Interdomain Omni-Logic Peer Review Standard & 352-Q&A Registry"
+  },
+  {
+   "id": 35,
+   "title": "HEXAD-SPR v1.0",
+   "url": "/vol1/hexad-spr-v1/",
+   "heading": "HEXAD-SPR v1.0: 11-Domain Interdomain Omni-Logic Peer Review Standard & 352-Q&A Registry",
+   "text": "Author: Unified Field Systems LLC; Publisher: Unified Field Systems LLC; Journal: Proceedings of the Interdomain Omni-Logic Colloquium Journal & Conference (PIOLCJC); Volume / Issue: Volume 1, Issue 1; Date: December 25, 2026; Document title: Appendix: HEXAD-SPR & Cookie Tush OS v2 Standard Verification Protocol (v1.0); Registry ID: HEXAD-SPR-STANDARD-QA-REGISTRY-v1.0; Format: Vector PDF, letter, 37 pages; License: CC BY 4.0; DOI: Not yet assigned. A Crossref DOI will be shown here once the Unified Field Systems LLC DOI prefix is issued."
+  },
+  {
+   "id": 36,
+   "title": "HEXAD-SPR v1.0",
+   "url": "/vol1/hexad-spr-v1/#abstract",
+   "heading": "Abstract — HEXAD-SPR v1.0",
+   "text": "It bridges formal proofs, finite-state algebra, algorithmic benchmarks, security threat models, physics and dimensional boundaries, and Cookie Tush OS v2 / TotalIntellect.si code verification in one unified verification protocol. This appendix sets out the Two-Track Review Architecture, the Track 1 desk-screen gates (the Mandatory Vector PDF Gate and the Executable Reproducibility Desk-Reject Gate), the standard protocol including the 36-pass HEXAD 6×6 ingestion sweep, and the complete registry of 352 Q&As: 132 verification questions across four complexity tiers, plus 220 recorded TotalIntellect.si Q&As. Every question carries its primary core domain among the eleven core domains — Mathematics, Logic, Physics, Chemistry, Biology, Psychology, Psycholinguistics, Computational / Super Intelligence (SI), Engineering, Finance / Economics, and Philosophy. Medical / Intratumoral remains the Conditional / Gated Domain Extension, contingent on the BepiColombo empirical verification gate. HEXAD-SPR is not external human journal peer review, journal acceptance, or endorsement."
+  },
+  {
+   "id": 37,
+   "title": "HEXAD-SPR v1.0",
+   "url": "/vol1/hexad-spr-v1/#domains",
+   "heading": "11-Domain Breakdown (352 Q&As)",
+   "text": "1 | Mathematics | 27 | 10 | 37 | Baseline recorded\n2 | Logic | 46 | 166 | 212 | Baseline recorded\n3 | Physics | 15 | 17 | 32 | Baseline recorded\n4 | Chemistry | 0 | 1 | 1 | Domain-gate placeholder slot; 1 recorded TotalIntellect.si Q&A\n5 | Biology | 0 | 4 | 4 | Domain-gate placeholder slot; 4 recorded TotalIntellect.si Q&As\n6 | Psychology | 0 | 1 | 1 | Domain-gate placeholder slot; 1 recorded TotalIntellect.si Q&A\n7 | Psycholinguistics | 2 | 10 | 12 | Baseline recorded\n8 | Computational / Super Intelligence (SI) | 30 | 0 | 30 | Baseline recorded; 0 recorded TotalIntellect.si Q&As tagged to this domain\n9 | Engineering | 12 | 6 | 18 | Baseline recorded\n10 | Finance / Economics | 0 | 0 | 0 | Domain-gate placeholder slot for future manuscripts\n11 | Philosophy | 0 | 5 | 5 | Domain-gate placeholder slot; 5 recorded TotalIntellect.si Q&As\n | Total (11 core domains) | 132 | 220 | 352 |\nExt. | Medical / Intratumoral GATED | 0 | 0 | 0 | Conditional / Gated Domain Extension, contingent on the BepiColombo empirical verification gate; not a core domain and not counted in the 352."
+  },
+  {
+   "id": 38,
+   "title": "HEXAD-SPR v1.0",
+   "url": "/vol1/hexad-spr-v1/#domains",
+   "heading": "11-Domain Breakdown (352 Q&As)",
+   "text": "Add. | Architecture | 0 | 0 | 0 | Additional domain covered by PIOLCJC; open for future manuscripts; not part of the HEXAD-SPR v1.0 11-domain baseline and not counted in the 352.\nAdd. | Metallurgy | 0 | 0 | 0 | Additional domain covered by PIOLCJC; open for future manuscripts; not part of the HEXAD-SPR v1.0 11-domain baseline and not counted in the 352.\nExact counts from HEXAD_SPR_STANDARD_QA_REGISTRY.json (eleven_domain_interdomain_matrix): 132 verification Q&As + 220 TotalIntellect.si Q&As = 352.\nVerification questions by complexity tier: Tier 1 Packaging, Integrity & Replay 28; Tier 2 Claim Governance, Regressions & Role Separation 44; Tier 3 Algorithmic, Benchmark, Security & Mutation Stress Tests 14; Tier 4 Deep Mathematics, Formal Proofs & Physics/Empirical Boundaries 46; total 132. By evidence class: EXHAUSTIVE_FINITE 51; ASSERTION 55; NUMERICAL 8; FORMAL_PROOF 16; EMPIRICAL 2.\nAll 132 verification questions are tagged Track 1 SYNTHETIC_VERIFIED and Track 2 AWAITING_HUMAN_REVIEW."
+  },
+  {
+   "id": 39,
+   "title": "HEXAD-SPR v1.0",
+   "url": "/vol1/hexad-spr-v1/#domains",
+   "heading": "11-Domain Breakdown (352 Q&As)",
+   "text": "Architecture and Metallurgy are additional domains covered by PIOLCJC. They are open for future manuscripts and are listed separately from the HEXAD-SPR v1.0 11-domain baseline, so they are not counted in the 352."
+  },
+  {
+   "id": 40,
+   "title": "HEXAD-SPR v1.0",
+   "url": "/vol1/hexad-spr-v1/#receipt",
+   "heading": "SHA-256 Receipt",
+   "text": "Verify locally, for example: sha256sum HEXAD_SPR_STANDARD_APPENDIX.pdf"
+  },
+  {
+   "id": 41,
+   "title": "HEXAD-SPR v1.0",
+   "url": "/vol1/hexad-spr-v1/#citation",
+   "heading": "Citation",
+   "text": "Unified Field Systems LLC. (2026). HEXAD-SPR v1.0: 11-Domain Interdomain Omni-Logic Peer Review Standard & 352-Q&A Registry. Proceedings of the Interdomain Omni-Logic Colloquium Journal & Conference, 1(1). Unified Field Systems LLC. https://piol.si/vol1/hexad-spr-v1/\nCompanion record: PIOLCJC Vol. 1 Founding Charter & Public Portal Specification"
+  },
+  {
+   "id": 42,
+   "title": "Publication Ethics, Corrections & Retraction Policy",
+   "url": "/policies/ethics/",
+   "heading": "Publication Ethics, Corrections & Retraction Policy",
+   "text": "This policy governs the conduct of authors, contributors, reviewers, and editors in the journal and conference proceedings of Proceedings of the Interdomain Omni-Logic Colloquium Journal & Conference (PIOLCJC). It is aligned with the core practices and guidance of the Committee on Publication Ethics (COPE); PIOLCJC does not claim COPE membership or endorsement.\nPublisher: Unified Field Systems LLC; Effective date: December 26, 2026; Version: 1.0\nEditorial Independence & Scope\nTwo-Track Review Governance\nAuthorship, Attribution & Conflict of Interest\nData, Code & Reproducibility Standards\nCorrections, Errata, Corrigenda & Retractions\nOpen-Access Licensing & Archival Integrity"
+  },
+  {
+   "id": 43,
+   "title": "Publication Ethics, Corrections & Retraction Policy",
+   "url": "/policies/ethics/#independence",
+   "heading": "1. Editorial Independence & Scope",
+   "text": "PIOLCJC is a Dual Journal & Incumbent Conference Proceedings venue published by Unified Field Systems LLC. It combines the journal Proceedings of the Interdomain Omni-Logic Colloquium Journal & Conference with the annual Interdomain Omni-Logic Colloquium Conference. Every submission accepted through the PIOLCJC review tracks receives a formal journal publication and an incumbent conference proceedings and presentation credit. Both records are linked, and neither replaces the other.\nThe PIOLCJC Editorial Board makes editorial decisions on the basis of evidence, reproducibility, scholarly merit, and compliance with this policy. Commercial interests, funding, institutional affiliation, and the reputation of an author do not determine those decisions. Submissions originating from Unified Field Systems LLC and its affiliated institutions are subject to the same standards as external submissions."
+  },
+  {
+   "id": 44,
+   "title": "Publication Ethics, Corrections & Retraction Policy",
+   "url": "/policies/ethics/#independence",
+   "heading": "1. Editorial Independence & Scope",
+   "text": "No submission is desk-rejected solely for crossing disciplinary boundaries. PIOLCJC considers research across the eleven core domains and the conditional extension described in HEXAD-SPR v1.0, together with the additional covered domains Architecture and Metallurgy. A PIOLCJC publication is never described as acceptance or peer review by an external journal."
+  },
+  {
+   "id": 45,
+   "title": "Publication Ethics, Corrections & Retraction Policy",
+   "url": "/policies/ethics/#two-track-governance",
+   "heading": "2. Two-Track Review Governance",
+   "text": "Every PIOLCJC record displays the status of Track 1 and Track 2 side by side. The two tracks maintain separate reviewers, reports, and records. Neither track substitutes for the other.\nTrack 1 · SYNTHETIC_VERIFIED\nSynthetic clean-room verification\nTrack 1 follows HEXAD-SPR v1.0. The Super Intelligence (SI) verification engine executes the submitted code in a clean room. The verification suite must detect 5/5 deliberate mutation controls.\nSix isolated synthetic reviewers, R01 – R06, each issue a separate report. Every material claim is entered in the 5-class Claim Register as ASSERTION, EXHAUSTIVE_FINITE, FORMAL_PROOF, NUMERICAL, or EMPIRICAL, with a verdict of PASS, FAIL, UNDERDEFINED, or NOT_TESTED.\nA computational PASS is not presented as physical, empirical, or clinical validation.\nTrack 2 · AWAITING_HUMAN_REVIEW"
+  },
+  {
+   "id": 46,
+   "title": "Publication Ethics, Corrections & Retraction Policy",
+   "url": "/policies/ethics/#two-track-governance",
+   "heading": "Independent human editorial and peer review",
+   "text": "Track 2 consists of independent human editorial and peer review by human editors, advisors, and external reviewers. It remains AWAITING_HUMAN_REVIEW until signed human reviews exist.\nEach signed review records the reviewer’s name, role, ORCID iD, affiliation, date, and Conflict-of-Interest disclosure. An author of a submission cannot serve as a Track 2 reviewer of that submission.\nHuman review does not replace the required Track 1 verification, and Track 1 verification never implies completed human peer review.\nEvery review is linked to the exact submission version it assessed. A material revision requires renewed verification, and the earlier review history remains visible. Reviewers and editors must keep unpublished submissions confidential and must not use unpublished material for their own research."
+  },
+  {
+   "id": 47,
+   "title": "Publication Ethics, Corrections & Retraction Policy",
+   "url": "/policies/ethics/#authorship",
+   "heading": "Contributor Register",
+   "text": "Every submission must include a Contributor Register identifying each author and contributor, the corresponding affiliation, and the specific contributions made. Listed authors must have approved the submitted version and must accept responsibility for the integrity of the publication. Guest authorship, ghost authorship, and the omission of qualifying contributors are prohibited. Any addition, removal, or reordering of authors requires the agreement of the affected authors and a documented explanation.\nThe use of Super Intelligence (SI) in preparing a manuscript, generating code, or analyzing data must be disclosed in the Contributor Register. SI systems cannot be listed as human authors. Human or institutional authors remain accountable for all submitted content."
+  },
+  {
+   "id": 48,
+   "title": "Publication Ethics, Corrections & Retraction Policy",
+   "url": "/policies/ethics/#authorship",
+   "heading": "Financial and institutional conflicts",
+   "text": "Authors must disclose all funding and all financial and institutional conflicts of interest, including employment, consulting, grants, patents, licensing interests, ownership, and advisory relationships relevant to the submission. Authors with no conflict must state that none exists. Editors and reviewers must disclose their own conflicts and recuse themselves when a conflict prevents an impartial assessment. Authors must also disclose any active external journal review of the same manuscript."
+  },
+  {
+   "id": 49,
+   "title": "Publication Ethics, Corrections & Retraction Policy",
+   "url": "/policies/ethics/#authorship",
+   "heading": "Attribution and originality",
+   "text": "Unattributed reuse is prohibited. Text, mathematics, data, code, figures, and ideas taken from other sources must be cited accurately. Plagiarism, unattributed reuse of one’s own previously published material, fabrication, falsification, and unauthorized reattribution are violations of this policy. Reused third-party material must carry the permissions and license notices required by its source."
+  },
+  {
+   "id": 50,
+   "title": "Publication Ethics, Corrections & Retraction Policy",
+   "url": "/policies/ethics/#reproducibility",
+   "heading": "4. Data, Code & Reproducibility Standards",
+   "text": "Every manuscript must be a dual-column, 100% vector PDF with 0 raster images, with embedded fonts and selectable text, in accordance with the Dual-Column Manuscript Standard. Mathematics, figures, diagrams, and tables must be vector elements.\nPublic data and code. Each submission must include the source code, data, and proof files needed to reproduce its results. Any restriction required by law, privacy, or a third-party license must be disclosed and explained.\nPublic manifest. Each published record must be accompanied by a public reproducibility_manifest.json listing every file with its byte size and SHA-256 digest.\nSHA-256 integrity receipts. SHA-256 integrity receipts are published so that readers can confirm that downloaded artifacts match the published files. Receipts are append-only; a new version receives a new receipt.\nNegative controls and counterexamples. Authors and reviewers must preserve negative controls, mutation-control results, failed tests, and counterexamples. Results with FAIL, UNDERDEFINED, or NOT_TESTED verdicts are published alongside PASS results."
+  },
+  {
+   "id": 51,
+   "title": "Publication Ethics, Corrections & Retraction Policy",
+   "url": "/policies/ethics/#reproducibility",
+   "heading": "4. Data, Code & Reproducibility Standards",
+   "text": "Falsification gates. The first page of each manuscript must state the conditions that would falsify its claims and the boundaries of its empirical evidence."
+  },
+  {
+   "id": 52,
+   "title": "Publication Ethics, Corrections & Retraction Policy",
+   "url": "/policies/ethics/#corrections",
+   "heading": "5. Corrections, Errata, Corrigenda & Retractions",
+   "text": "PIOLCJC follows a COPE-aligned process for maintaining the published record. Published versions are never silently altered or deleted. Authors, reviewers, and readers may report errors, suspected misconduct, or counterexamples to the PIOLCJC Editorial Board, which administers the Public Counterexample Docket. Reports should identify the publication, the affected claim or passage, and the supporting evidence."
+  },
+  {
+   "id": 53,
+   "title": "Publication Ethics, Corrections & Retraction Policy",
+   "url": "/policies/ethics/#corrections",
+   "heading": "Investigation",
+   "text": "The Editorial Board examines the report impartially, gives the authors an opportunity to respond, and recuses any editor or reviewer with a conflict of interest. If a serious concern remains unresolved during an investigation, the Editorial Board may publish a linked expression of concern. Good-faith reports are handled without retaliation."
+  },
+  {
+   "id": 54,
+   "title": "Publication Ethics, Corrections & Retraction Policy",
+   "url": "/policies/ethics/#corrections",
+   "heading": "Corrections, errata, and corrigenda",
+   "text": "An erratum corrects an error introduced during editing or publication. A corrigendum corrects an author error. A correction is appropriate when the error is limited and the principal conclusions remain reliable. Every correction is issued as a permanent, dated, and versioned correction notice stating what changed, why, and which version is affected. The notice and the original record link to each other. A corrected version receives its own version identifier, reproducibility manifest, and SHA-256 receipts, while earlier versions remain accessible and identified as superseded."
+  },
+  {
+   "id": 55,
+   "title": "Publication Ethics, Corrections & Retraction Policy",
+   "url": "/policies/ethics/#corrections",
+   "heading": "Retractions",
+   "text": "PIOLCJC retracts a publication when a material claim is falsified and the remaining findings cannot be relied upon, or when misconduct such as fabrication, falsification, or plagiarism is confirmed. A permanent retraction notice identifies the publication, states the reasons clearly, and records who initiated the retraction. The retracted article and the retraction notice are prominently cross-linked. The original record remains available, clearly marked as retracted, except where removal is required by law. The same notice is applied to the linked journal and conference records, and registered DOI metadata is updated where a DOI exists."
+  },
+  {
+   "id": 56,
+   "title": "Publication Ethics, Corrections & Retraction Policy",
+   "url": "/policies/ethics/#corrections",
+   "heading": "Preservation of counterexamples",
+   "text": "Counterexamples are filed with runnable code and the identifiers of the target paper and claim. Each filing is replayed against the published bundle, and its outcome is logged. A confirmed counterexample is preserved permanently beside the paper, credited to its submitter, and recorded through a new ledger entry that updates the claim’s verdict. Counterexamples that are not confirmed remain logged with the reason. Original verdicts and earlier evidence remain visible in the history, so that readers can trace every change."
+  },
+  {
+   "id": 57,
+   "title": "Publication Ethics, Corrections & Retraction Policy",
+   "url": "/policies/ethics/#licensing",
+   "heading": "6. Open-Access Licensing & Archival Integrity",
+   "text": "PIOLCJC publications are open access under the Creative Commons Attribution 4.0 International (CC BY 4.0) license. Readers may share and adapt licensed content, including for commercial purposes, provided they give appropriate credit, link to the license, and indicate changes. Separately identified third-party material remains subject to its stated license. Correction notices and retraction notices are freely accessible.\nUnder the PIOLCJC archival sealing standard, published archival manuscripts and artifacts carry Unified Field Systems LLC’s proprietary integrity watermarking and non-arbitrary ninth-dimensional encryption, with fail-closed verification. These measures preserve provenance and help detect unauthorized alteration or reattribution while keeping published papers openly readable."
+  },
+  {
+   "id": 58,
+   "title": "Publication Ethics, Corrections & Retraction Policy",
+   "url": "/policies/ethics/#licensing",
+   "heading": "6. Open-Access Licensing & Archival Integrity",
+   "text": "Fail-closed verification accepts an archival record only when its seal is valid; a missing, altered, or invalid seal is rejected. The Volume 1 founding documents currently published on this portal are the original files and do not yet carry the proprietary archival seal. They remain verifiable through their public reproducibility manifests and SHA-256 digests.\nArchival sealing does not change the open-access license and does not change review status. Track 1 (SYNTHETIC_VERIFIED) and Track 2 (AWAITING_HUMAN_REVIEW) remain strictly separate. Permanent bibliographic addresses, including the Vol. 1 Charter, are maintained for the scholarly record."
+  }
+ ]
+}

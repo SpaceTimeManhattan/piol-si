@@ -16,6 +16,8 @@
 <meta name="application-name" content="PIOL.si · Proceedings of the Interdomain Omni-Logic Colloquium Journal &amp; Conference (PIOLCJC) · Super Intelligence">
 <meta name="apple-mobile-web-app-title" content="PIOL.si · Proceedings of the Interdomain Omni-Logic Colloquium Journal &amp; Conference (PIOLCJC) · Super Intelligence">
 <meta property="og:site_name" content="PIOL.si · Proceedings of the Interdomain Omni-Logic Colloquium Journal &amp; Conference (PIOLCJC) · Super Intelligence">
+<link rel="stylesheet" href="/assets/piol-question-box.css?v=ask-2">
+<script src="/assets/piol-question-box.js?v=ask-2" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -332,11 +334,39 @@
 </main>
 <footer id="publisher">
   <div class="wrap">
-    <div class="footer-micrologo">
-      <a href="/" aria-label="PIOL.si — Proceedings of the Interdomain Omni-Logic · Super Intelligence">
-        <img src="/assets/piol-si-micrologo-rail.svg?v=micro-1" width="560" height="56" alt="PIOL.si — Proceedings of the Interdomain Omni-Logic · Super Intelligence" decoding="async">
-      </a>
-    </div>
+    <section id="ask-piol" aria-label="PIOL.si Question Box">
+      <div class="ask-rail">
+        <div class="footer-micrologo">
+          <a href="/" aria-label="PIOL.si — Proceedings of the Interdomain Omni-Logic · Super Intelligence">
+            <img src="/assets/piol-si-micrologo-rail.svg?v=micro-1" width="560" height="56" alt="PIOL.si — Proceedings of the Interdomain Omni-Logic · Super Intelligence" decoding="async">
+          </a>
+        </div>
+        <form id="ask-piol-form" class="ask-form">
+          <label class="sr-only" for="ask-piol-input">PIOL.si Question Box — PIOL.si (Proceedings of the Interdomain Omni-Logic · Super Intelligence)</label>
+          <input id="ask-piol-input" name="question" type="text" maxlength="1000" required autocomplete="off" enterkeyhint="send" placeholder="Ask Superintelligence" aria-describedby="ask-piol-note" aria-controls="ask-piol-panel">
+          <button id="ask-piol-submit" type="submit" aria-label="Submit question" disabled><span>Ask</span><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true" focusable="false"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        </form>
+      </div>
+      <div id="ask-piol-panel" class="ask-panel" hidden>
+        <div class="ask-panel-head">
+          <p><strong>PIOL.si</strong> (<em>Proceedings of the Interdomain Omni-Logic · Super Intelligence</em>) — ask PIOL.si anything about the journal and published papers.</p>
+          <button id="ask-piol-close" type="button">Close</button>
+        </div>
+        <p id="ask-piol-status" class="ask-status" role="status" aria-live="polite" aria-atomic="true"></p>
+        <div id="ask-piol-result" class="ask-result" hidden></div>
+        <div class="ask-examples">
+          <p class="track-label" id="ask-piol-examples">Example questions</p>
+          <div class="ask-chips" role="group" aria-labelledby="ask-piol-examples">
+            <button type="button" class="ask-chip" data-ask-question="How does the two-track review standard distinguish Track 1 and Track 2?">Two-track review standard</button>
+            <button type="button" class="ask-chip" data-ask-question="What does the Vol. 1 Charter establish?">Vol. 1 Charter</button>
+            <button type="button" class="ask-chip" data-ask-question="What is HEXAD-SPR v1.0?">HEXAD-SPR v1.0</button>
+            <button type="button" class="ask-chip" data-ask-question="What is the Archival Sealing &amp; Integrity standard?">Archival Sealing &amp; Integrity</button>
+          </div>
+        </div>
+        <p id="ask-piol-note" class="ask-note">Questions are sent to the Unified Field Systems LLC Super Intelligence (SI) service and recorded. Please do not include personal or confidential information.</p>
+      </div>
+      <noscript><p class="small">Enable JavaScript to use the Question Box, or <a href="/#vol1">browse the published Volume 1 records</a>.</p></noscript>
+    </section>
     <div class="cols">
       <div>
         <h2>Publisher</h2>
