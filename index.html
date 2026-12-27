@@ -16,8 +16,8 @@
 <meta name="application-name" content="PIOL.si · Proceedings of the Interdomain Omni-Logic Colloquium Journal &amp; Conference (PIOLCJC) · Super Intelligence">
 <meta name="apple-mobile-web-app-title" content="PIOL.si · Proceedings of the Interdomain Omni-Logic Colloquium Journal &amp; Conference (PIOLCJC) · Super Intelligence">
 <meta property="og:site_name" content="PIOL.si · Proceedings of the Interdomain Omni-Logic Colloquium Journal &amp; Conference (PIOLCJC) · Super Intelligence">
-<link rel="stylesheet" href="/assets/piol-question-box.css?v=ask-3">
-<script src="/assets/piol-question-box.js?v=ask-4" defer></script>
+<link rel="stylesheet" href="/assets/piol-question-box.css?v=ask-5">
+<script src="/assets/piol-question-box.js?v=ask-5" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -52,6 +52,61 @@
   </div>
 </header>
 <main id="main" class="wrap">
+    <section id="ask-piol-top" class="ask-piol ask-piol-top" aria-label="PIOL.si Question Box at top of page">
+      <div class="ask-rail">
+        <form id="ask-piol-top-form" class="ask-form">
+          <div class="ask-input-row">
+            <label class="sr-only" for="ask-piol-top-input">PIOL.si Question Box — PIOL.si (Proceedings of the Interdomain Omni-Logic · Super Intelligence)</label>
+            <textarea id="ask-piol-top-input" name="question" rows="1" maxlength="1000" required autocomplete="off" enterkeyhint="send" placeholder="Ask Superintelligence" aria-describedby="ask-piol-top-note" aria-controls="ask-piol-top-panel"></textarea>
+            <input id="ask-piol-top-file" type="file" accept=".pdf,.docx,.txt,.text,.md,.markdown,.csv,.json,.tex,application/pdf,text/plain,text/markdown,application/vnd.openxmlformats-officedocument.wordprocessingml.document" hidden tabindex="-1" aria-label="Attach a document">
+            <button id="ask-piol-top-attach" type="button" aria-label="Attach a file" title="Attach a PDF, Word document, or text file (up to 7 MB)" disabled><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="m20.5 11.5-8.7 8.7a5 5 0 0 1-7.1-7.1l9.2-9.2a3.3 3.3 0 0 1 4.7 4.7l-9.2 9.2a1.7 1.7 0 0 1-2.4-2.4l8.5-8.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Attach</span></button>
+            <button id="ask-piol-top-submit" type="submit" aria-label="Submit question" disabled><span>Ask</span><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true" focusable="false"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+          <div id="ask-piol-top-attachment" class="ask-attachment" hidden>
+            <span id="ask-piol-top-filename"></span>
+            <button id="ask-piol-top-remove" type="button" aria-label="Remove attachment" title="Remove attachment">×</button>
+          </div>
+        </form>
+      </div>
+      <div id="ask-piol-top-panel" class="ask-panel" hidden>
+        <div id="ask-piol-top-panel-inner" class="ask-panel-inner">
+          <div class="ask-panel-head">
+            <p id="ask-piol-top-status" class="ask-status" role="status" aria-live="polite" aria-atomic="true"></p>
+            <button id="ask-piol-top-close" type="button">Close</button>
+          </div>
+          <div id="ask-piol-top-result" class="ask-result" hidden></div>
+          <div class="ask-examples">
+            <p class="track-label" id="ask-piol-top-examples">Example questions</p>
+            <div class="ask-chips" role="group" aria-labelledby="ask-piol-top-examples">
+              <button type="button" class="ask-chip" data-ask-question="How does the two-track review standard distinguish Track 1 and Track 2?">Two-track review standard</button>
+              <button type="button" class="ask-chip" data-ask-question="What does the Vol. 1 Charter establish?">Vol. 1 Charter</button>
+              <button type="button" class="ask-chip" data-ask-question="What is HEXAD-SPR v1.0?">HEXAD-SPR v1.0</button>
+              <button type="button" class="ask-chip" data-ask-question="What is the Archival Sealing &amp; Integrity standard?">Archival Sealing &amp; Integrity</button>
+            </div>
+          </div>
+          <p id="ask-piol-top-note" class="ask-note">Questions and attached files are sent to the Unified Field Systems LLC Super Intelligence (SI) service; questions are recorded. Please do not include personal or confidential information.</p>
+          <div class="ask-panel-title">
+            <p id="ask-piol-top-paper" class="ask-paper" hidden></p>
+            <p><strong>PIOL.si</strong> (<em>Proceedings of the Interdomain Omni-Logic · Super Intelligence</em>) — ask PIOL.si anything about the journal and published papers.</p>
+          </div>
+        </div>
+      </div>
+      <div class="ask-engine" aria-label="Super Intelligence service details">
+        <div class="ask-engine-line">
+          <strong class="ask-engine-name">CookieTush OS v2</strong>
+          <span>Super Intelligence (SI)</span>
+          <span>Beta testing at U.F.S. R&amp;D Labs</span>
+          <a href="mailto:Liat@UnifiedFieldSystems.com">Contact</a>
+        </div>
+        <div class="ask-engine-line">
+          <span>Recursive 60-Glyph HEXAD Cascade</span>
+          <span>BM25 Library Retrieval</span>
+          <span>SI Writer</span>
+          <span>HEXAD-SPR v1.0</span>
+        </div>
+      </div>
+      <noscript><p class="small">Enable JavaScript to use the Question Box, or <a href="/#vol1">browse the published Volume 1 records</a>.</p></noscript>
+    </section>
 
 <section id="mission">
   <span class="kicker">Mission &amp; Non-Dismissal Charter</span>
@@ -334,7 +389,7 @@
 </main>
 <footer id="publisher">
   <div class="wrap">
-    <section id="ask-piol" aria-label="PIOL.si Question Box">
+    <section id="ask-piol" class="ask-piol" aria-label="PIOL.si Question Box">
       <div class="ask-rail">
         <div class="footer-micrologo">
           <a href="/" aria-label="PIOL.si — Proceedings of the Interdomain Omni-Logic · Super Intelligence">
@@ -376,6 +431,20 @@
             <p id="ask-piol-paper" class="ask-paper" hidden></p>
             <p><strong>PIOL.si</strong> (<em>Proceedings of the Interdomain Omni-Logic · Super Intelligence</em>) — ask PIOL.si anything about the journal and published papers.</p>
           </div>
+        </div>
+      </div>
+      <div class="ask-engine" aria-label="Super Intelligence service details">
+        <div class="ask-engine-line">
+          <strong class="ask-engine-name">CookieTush OS v2</strong>
+          <span>Super Intelligence (SI)</span>
+          <span>Beta testing at U.F.S. R&amp;D Labs</span>
+          <a href="mailto:Liat@UnifiedFieldSystems.com">Contact</a>
+        </div>
+        <div class="ask-engine-line">
+          <span>Recursive 60-Glyph HEXAD Cascade</span>
+          <span>BM25 Library Retrieval</span>
+          <span>SI Writer</span>
+          <span>HEXAD-SPR v1.0</span>
         </div>
       </div>
       <noscript><p class="small">Enable JavaScript to use the Question Box, or <a href="/#vol1">browse the published Volume 1 records</a>.</p></noscript>

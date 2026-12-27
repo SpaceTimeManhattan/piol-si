@@ -1,16 +1,18 @@
 (() => {
   "use strict";
-  const section = document.getElementById("ask-piol");
-  if (!section) return;
+  document.querySelectorAll("section.ask-piol").forEach(initQuestionBox);
+
+  function initQuestionBox(section) {
+  const part = name => document.getElementById(section.id + "-" + name);
 
   const endpoint = "https://cookietush-os.onrender.com/api/ask";
   const form = section.querySelector("form");
-  const input = section.querySelector("#ask-piol-input");
-  const submit = section.querySelector("#ask-piol-submit");
-  const status = section.querySelector("#ask-piol-status");
-  const result = section.querySelector("#ask-piol-result");
-  const panel = section.querySelector("#ask-piol-panel");
-  const close = section.querySelector("#ask-piol-close");
+  const input = part("input");
+  const submit = part("submit");
+  const status = part("status");
+  const result = part("result");
+  const panel = part("panel");
+  const close = part("close");
   const documents = {
     "PIOL-001": {title: "PIOL.si Journal Portal", url: "/"},
     "PIOL-002": {title: "PIOLCJC Vol. 1 Founding Charter & Public Portal Specification", url: "/vol1/piolc-charter/"},
@@ -313,7 +315,7 @@
     return null;
   }
 
-  const paperTitle = section.querySelector("#ask-piol-paper");
+  const paperTitle = part("paper");
   function showPaper(title, url) {
     paperTitle.replaceChildren();
     paperTitle.hidden = !title;
@@ -326,8 +328,8 @@
     result.hidden = false;
     const attached = live.sources.length && live.sources[0].title.startsWith("Attached file: ");
     status.textContent = attached
-      ? "Answer from Cookie Tush OS v2, based on your attached file."
-      : "Answer from Cookie Tush OS v2.";
+      ? "Answer from CookieTush OS v2, based on your attached file."
+      : "Answer from CookieTush OS v2.";
     result.append(el("h3", "", "PIOL.si answer"));
     const body = el("div", "ask-answer");
     live.answer.replace(/\*\*/g, "").split(/\n\s*\n/).forEach(part => {
@@ -369,11 +371,11 @@
 
   // Attachments: PDFs are sent directly; text documents are converted to PDF in the browser,
   // because the journal's SI service reads document uploads through pdf_base64.
-  const fileInput = section.querySelector("#ask-piol-file");
-  const attachButton = section.querySelector("#ask-piol-attach");
-  const fileChip = section.querySelector("#ask-piol-attachment");
-  const fileName = section.querySelector("#ask-piol-filename");
-  const removeFile = section.querySelector("#ask-piol-remove");
+  const fileInput = part("file");
+  const attachButton = part("attach");
+  const fileChip = part("attachment");
+  const fileName = part("filename");
+  const removeFile = part("remove");
   const MAX_FILE_BYTES = 7 * 1024 * 1024;
   const TEXT_TYPES = new Set(["txt", "text", "md", "markdown", "csv", "json", "tex"]);
   let selected = null;
@@ -874,7 +876,7 @@
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
   let previousHeight = 0;
   let expansion = null;
-  const inner = section.querySelector("#ask-piol-panel-inner");
+  const inner = part("panel-inner");
   if ("ResizeObserver" in window) {
     const observer = new ResizeObserver(() => {
       if (panel.hidden) { previousHeight = 0; return; }
@@ -896,4 +898,5 @@
   }
   submit.disabled = false;
   attachButton.disabled = false;
+  }
 })();
