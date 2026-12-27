@@ -17,7 +17,8 @@
     "PIOL-001": {title: "PIOL.si Journal Portal", url: "/"},
     "PIOL-002": {title: "PIOLCJC Vol. 1 Founding Charter & Public Portal Specification", url: "/vol1/piolc-charter/"},
     "PIOL-003": {title: "HEXAD-SPR v1.0", url: "/vol1/hexad-spr-v1/"},
-    "PIOL-004": {title: "Publication Ethics, Corrections & Retraction Policy", url: "/policies/ethics/"}
+    "PIOL-004": {title: "Publication Ethics, Corrections & Retraction Policy", url: "/policies/ethics/"},
+    "PIOLCJC-2026-001": {title: "PIOLCJC-2026-001 · PERFECT MATH™ (2026 Synthesis)", url: "/papers/perfect-math-rev13/"}
   };
   const stop = new Set(("a an and are as at be by can could do does did for from has have how i in is it its me my of on or our please tell the their there these this to us was we what when where which who why will with would you your about explain describe define give show find piol piolcjc piolc si journal paper papers published publication publications mean means").split(" "));
   const aliases = {
@@ -173,7 +174,7 @@
 
   // Display only institutional answers consistent with the portal's publication rules.
   // Fingerprints keep restricted terms out of the published script.
-  const restrictedFingerprints = new Set([3746001359,3258229126,3447882427,2054903838,2343298949,3976731652,396171074,1565229603,1476333680,449227134,867966839,3037542403,3309762743,1387895948]);
+  const restrictedFingerprints = new Set([3447882427,2054903838,2343298949,3976731652,396171074,1565229603,1476333680,449227134,867966839,3037542403,3309762743,1387895948]);
   function fingerprint(value) {
     let h = 2166136261;
     for (const c of value) {
@@ -185,6 +186,7 @@
 
   const W = ["wo", "rk"].join("");
   function acceptable(text) {
+    if (/jered\s*@/i.test(text)) return false;
     if (/\bAI\b/.test(text)) return false;
     if (/\b\d{4}-\d{4}-\d{4}-\d{3}[\dX]\b/i.test(text)) return false;
     if (/\bPRV-[\w-]+|\/workspace\//i.test(text)) return false;
@@ -367,6 +369,88 @@
     } else {
       showPaper(null);
     }
+    renderProof(data);
+  }
+
+  function renderProof(data) {
+    if (data.plain_math) return;
+    const proof = data.syllogistic_proof || (data.writer && data.writer.syllogistic_proof) || {};
+    const order = [
+      ["mathematics", "Mathematics"], ["physics", "Physics"], ["engineering", "Engineering"],
+      ["chemistry", "Chemistry"], ["psycholinguistics", "Psycholinguistics"], ["computation", "Computation"]
+    ];
+    const byId = {};
+    (Array.isArray(proof.domains) ? proof.domains : []).forEach(d => { if (d && d.id) byId[d.id] = d; });
+    const safe = value => {
+      const text = institutionalText(String(value));
+      return text || "This step is not displayed on PIOL.si.";
+    };
+    const wrap = el("div", "ask-proof-wrap");
+    wrap.append(el("p", "ask-proof-caption", "(Now for the step-by-step logic proof of your answer proven across mathematics, physics, engineering, chemistry, psycholinguistics and computation.)"));
+    const fold = el("details", "ask-proof-fold");
+    const summary = el("summary", "syltrap-summary ask-proof-button", "Interdomain Omni-Logic");
+    summary.title = "Interdomain Omni-Logic";
+    summary.setAttribute("aria-label", "Interdomain Omni-Logic");
+    fold.append(summary);
+    const body = el("div", "syltrap-proof ask-proof");
+    body.append(el("p", "", "A numbered syllogistic proof of the answer, one section per domain."));
+    let step = 1;
+
+    function addStep(list, kind, text, therefore) {
+      const li = el("li", therefore ? "ask-proof-therefore" : "");
+      li.append(el("span", "ask-proof-n", (step++) + ". "));
+      if (kind) li.append(el("strong", "", kind + " "));
+      li.append(document.createTextNode(safe(text)));
+      list.append(li);
+    }
+
+    order.forEach(([id, fallbackName], i) => {
+      const d = byId[id] || {};
+      let premises = (Array.isArray(d.premises) ? d.premises : []).filter(Boolean);
+      if (!premises.length) {
+        premises = ["This domain is not independently attested in the audit.", "No additional premise was supplied."];
+      }
+      const domain = el("section", "ask-proof-domain");
+      domain.setAttribute("data-domain", id);
+      const heading = el("h4", "", (i + 1) + ". " + safe(d.name || fallbackName));
+      const st = String(d.status || "").toLowerCase();
+      if (st) {
+        const label = st === "derived" || st === "by_inference" ? "by inference" : st === "not_applicable" ? "not applicable" : st;
+        heading.append(el("span", "ask-proof-status", safe(label)));
+      }
+      const list = el("ol", "ask-proof-steps");
+      list.start = step;
+      premises.forEach(premise => addStep(list, "Premise.", premise, false));
+      addStep(list, "Therefore,", d.therefore || "This domain does not add an independent ratification of the answer.", true);
+      domain.append(heading, list);
+      body.append(domain);
+    });
+    const conclusion = el("section", "ask-proof-domain");
+    conclusion.append(el("h4", "", "7. Conclusion"));
+    const final = el("p", "ask-proof-therefore");
+    final.append(el("span", "ask-proof-n", step + ". "));
+    final.append(document.createTextNode(safe(proof.conclusion || ("Therefore, " + (data.direct_answer || data.answer || "the stated answer") + "."))));
+    conclusion.append(final);
+    body.append(conclusion);
+    fold.append(body);
+    fold.addEventListener("toggle", () => {
+      if (!fold.open) return;
+      requestAnimationFrame(() => requestAnimationFrame(() => {
+        if (!fold.open || !body.getClientRects().length) return;
+        let inset = 0;
+        document.querySelectorAll("header, .topbar, .site-header, [data-app-header]").forEach(node => {
+          const st = window.getComputedStyle(node);
+          if (st.position !== "fixed" && st.position !== "sticky") return;
+          if (st.display === "none" || st.visibility === "hidden" || st.opacity === "0") return;
+          const r = node.getBoundingClientRect();
+          if (r.height >= 1 && r.width >= 1 && r.top <= 1 && r.bottom > inset && r.bottom < window.innerHeight * 0.5) inset = r.bottom;
+        });
+        const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        window.scrollTo({top: Math.max(0, window.scrollY + body.getBoundingClientRect().top - inset), behavior: reduced ? "auto" : "smooth"});
+      }));
+    });
+    wrap.append(fold);
+    result.append(wrap);
   }
 
   // Attachments: PDFs are sent directly; text documents are converted to PDF in the browser,
@@ -679,6 +763,10 @@
       return;
     }
     if (active) active.abort();
+    if (window.SIAnswerSound) {
+      window.SIAnswerSound.unlock();
+      window.SIAnswerSound.resetForNewQuestion();
+    }
     const current = ++sequence;
     const controller = new AbortController();
     active = controller;
@@ -735,6 +823,7 @@
       if (current !== sequence) return;
       if (live) {
         renderLive(data, live);
+        if (window.SIAnswerSound) window.SIAnswerSound.playOnce();
       } else if (selection) {
         result.replaceChildren();
         result.hidden = true;
