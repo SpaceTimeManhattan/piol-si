@@ -283,7 +283,10 @@
         const overlap = answerTerms.filter(t => docTerms.has(t)).length;
         if (overlap < Math.min(2, docTerms.size)) return null;
       }
-      const answer = institutionalText(raw);
+      const display = attachment && attachment.name !== attachment.file.name
+        ? raw.split("[PDF:" + attachment.name).join("[PDF:" + attachment.file.name)
+        : raw;
+      const answer = institutionalText(display);
       if (!answer) continue;
       const visible = [];
       const seen = new Set();
