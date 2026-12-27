@@ -148,3 +148,13 @@ tr.total-row td{font-weight:700;background:#f8f7f3;border-top:2px solid var(--ru
   .mast-details{margin-top:12px}
   .mast-details .mast-sub{font-size:.95rem}
 }
+
+/* PIOL.si horizontal rail micrologo */
+footer .footer-micrologo{display:flex;align-items:center;justify-content:flex-start;margin:0 0 24px;padding:0 0 22px;border-bottom:1px solid #C59B27}
+footer .footer-micrologo a{display:block;width:560px;max-width:100%;min-width:0;line-height:0;text-decoration:none;background:transparent}
+footer .footer-micrologo img{display:block;width:100%;max-width:100%;height:auto;aspect-ratio:319.1656 / 32;background:transparent}
+footer .footer-micrologo a:focus-visible{outline:2px solid #0052FF;outline-offset:5px}
+@media (max-width:680px){
+  footer .footer-micrologo{justify-content:center;margin-bottom:20px;padding-bottom:18px}
+  footer .footer-micrologo a{width:100%;max-width:480px}
+}
