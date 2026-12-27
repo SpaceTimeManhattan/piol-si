@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">PIOLCJC Full-Spectrum Hexad Prism</title>
+  <g id="hexad-prism">
+    <polygon id="outer-0" fill="#00DDF8" points="130.5,5.443 232.887,64.557 193.818,87.113 130.5,50.557"/>
+    <polygon id="outer-right" fill="#FF0055" points="235.387,68.887 235.387,144.113 196.318,121.557 196.318,91.443"/>
+    <polygon id="outer-2" fill="#00C86B" points="232.887,191.443 130.5,250.557 130.5,205.443 193.818,168.887"/>
+    <polygon id="outer-3" fill="#6B1BFF" points="125.5,250.557 23.113,191.443 62.182,168.887 125.5,205.443"/>
+    <polygon id="outer-4" fill="#0052FF" points="20.613,187.113 20.613,68.887 59.682,91.443 59.682,164.557"/>
+    <polygon id="outer-5" fill="#0052FF" points="23.113,64.557 125.5,5.443 125.5,50.557 62.182,87.113"/>
+    <polygon id="inner-upper-right" fill="#6B1BFF" points="130.5,56.33 191.318,91.443 191.318,118.67 130.5,83.557"/>
+    <polygon id="solar-gold-wedge" fill="#FFC000" points="167.739,110.83 229.939,146.741 193.951,163.19 167.739,148.057"/>
+    <polygon id="inner-2" fill="#00DDF8" points="188.818,166 130.5,199.67 130.5,172.443 165.239,152.387"/>
+    <polygon id="inner-3" fill="#FF0055" points="125.5,199.67 67.182,166 90.761,152.387 125.5,172.443"/>
+    <polygon id="inner-4" fill="#FF0055" points="64.682,161.67 64.682,94.33 88.261,107.943 88.261,148.057"/>
+    <polygon id="inner-5" fill="#FF0055" points="67.182,90 125.5,56.33 125.5,83.557 90.761,103.613"/>
+  </g>
+</svg>

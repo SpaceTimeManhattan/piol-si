@@ -1,0 +1,150 @@
+/* PIOLC — piol.si */
+:root{
+  --paper:#fafaf8; --white:#ffffff; --ink:#111827; --slate:#475569;
+  --gold:#8a6d3b; --navy:#1e3a5f; --rule:#e3e0d8; --rule-strong:#cfc9bb;
+  --badge-bg:#f4efe4; --await-bg:#eef2f7; --gated-bg:#f6f1e8;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,"Times New Roman",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.62}
+a{color:var(--navy);text-decoration-thickness:1px;text-underline-offset:2px}
+a:hover{color:var(--gold)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--navy);color:#fff;padding:8px 12px;z-index:10}
+.skip:focus{left:8px;top:8px}
+
+/* Masthead */
+.masthead{background:var(--white);border-bottom:3px double var(--gold)}
+.mast-top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid var(--rule);font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--slate)}
+.mast-top a{color:var(--slate);text-decoration:none}
+
+.mast-main{display:flex;align-items:center;gap:22px;padding:26px 0 22px}
+.emblem{flex:0 0 auto;width:76px;height:76px;display:block;align-self:center;object-fit:contain}
+.mast-main>div{min-width:0}
+.mast-title{margin:0;font-family:var(--serif);font-weight:600;font-size:clamp(1.55rem,3.4vw,2.35rem);line-height:1.15;letter-spacing:-.005em}
+.mast-title a{color:var(--ink);text-decoration:none}
+.mast-sub{margin:6px 0 0;font-family:var(--serif);font-style:italic;color:var(--slate);font-size:1.02rem}
+.mast-pub{margin:4px 0 0;font-size:.86rem;color:var(--slate);letter-spacing:.02em}
+.nav{display:flex;flex-wrap:wrap;gap:6px 20px;padding:10px 0;border-top:1px solid var(--rule);font-size:.9rem}
+.nav a{color:var(--ink);text-decoration:none;font-weight:500}
+.nav a:hover{color:var(--gold)}
+.nav a[aria-current]{color:var(--gold);border-bottom:2px solid var(--gold)}
+
+/* Sections */
+main{padding:8px 0 40px}
+section{padding:34px 0;border-bottom:1px solid var(--rule)}
+section:last-of-type{border-bottom:none}
+h2{font-family:var(--serif);font-weight:600;font-size:1.65rem;line-height:1.25;margin:0 0 14px;color:var(--ink)}
+h3{font-family:var(--serif);font-weight:600;font-size:1.22rem;line-height:1.3;margin:0 0 10px}
+h2 .kicker, .kicker{display:block;font-family:var(--sans);font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:6px}
+p{margin:0 0 12px}
+.lede{font-family:var(--serif);font-size:1.18rem;line-height:1.6;color:#1f2937}
+.rule-callout{margin:18px 0;padding:16px 20px;border-left:4px solid var(--gold);background:var(--white);border-top:1px solid var(--rule);border-right:1px solid var(--rule);border-bottom:1px solid var(--rule);font-family:var(--serif);font-size:1.12rem}
+.rule-callout strong{color:var(--navy)}
+.muted{color:var(--slate)}
+.small{font-size:.88rem}
+code, .mono{font-family:var(--mono);font-size:.86em}
+code{background:#f1efe9;padding:1px 5px;border-radius:3px;color:#1f2937;word-break:break-word}
+.hash{font-family:var(--mono);font-size:.8rem;word-break:break-all;color:#1f2937}
+
+/* Tracks */
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{background:var(--white);border:1px solid var(--rule);border-top:3px solid var(--navy);padding:20px 22px}
+.card.gold{border-top-color:var(--gold)}
+.card ul, .card ol{margin:8px 0 0;padding-left:20px}
+.card li{margin:0 0 8px}
+.track-label{font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--navy);margin:0 0 4px}
+.card.gold .track-label{color:var(--gold)}
+
+/* Badges */
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.badge{display:inline-flex;align-items:center;gap:6px;font-size:.76rem;font-weight:600;letter-spacing:.03em;padding:4px 10px;border:1px solid var(--rule-strong);border-radius:2px;background:var(--white);white-space:nowrap}
+.badge .t{font-weight:500;color:var(--slate);text-transform:uppercase;letter-spacing:.08em;font-size:.68rem}
+.badge .s{font-family:var(--mono);font-size:.74rem}
+.badge.t1{background:var(--badge-bg);border-color:#d9cba9}
+.badge.t1 .s{color:#6b5326}
+.badge.t2{background:var(--await-bg);border-color:#c5d0de}
+.badge.t2 .s{color:var(--navy)}
+.badge.gated{background:var(--gated-bg);border-color:#d9cba9}
+.badge.gated .s{color:#6b5326}
+
+/* Tables */
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--rule);background:var(--white)}
+table{border-collapse:collapse;width:100%;font-size:.92rem}
+caption{text-align:left;padding:10px 12px;font-family:var(--serif);font-style:italic;color:var(--slate);caption-side:bottom;font-size:.86rem}
+th,td{padding:9px 12px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
+thead th{background:#f3f1eb;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:#334155;border-bottom:2px solid var(--rule-strong)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;font-family:var(--mono);font-size:.86rem}
+tbody tr:last-child td{border-bottom:none}
+tfoot td{font-weight:700;background:#f8f7f3;border-top:2px solid var(--rule-strong)}
+tr.gated-row td{background:var(--gated-bg)}
+
+/* Issue cards */
+.issue-card{display:flex;flex-direction:column;gap:8px;background:var(--white);border:1px solid var(--rule);padding:22px 24px}
+.issue-card .vol{font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.issue-card h3 a{color:var(--ink);text-decoration:none}
+.issue-card h3 a:hover{color:var(--gold);text-decoration:underline}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.btn{display:inline-block;padding:9px 16px;border:1px solid var(--navy);background:var(--navy);color:#fff;text-decoration:none;font-size:.9rem;font-weight:600;border-radius:2px}
+.btn:hover{background:#16304f;color:#fff}
+.btn.secondary{background:var(--white);color:var(--navy)}
+.btn.secondary:hover{background:#f3f1eb;color:var(--navy)}
+.btn .ext{font-family:var(--mono);font-size:.74rem;opacity:.85;margin-left:6px}
+
+/* Bibliographic page */
+.breadcrumb{font-size:.84rem;color:var(--slate);padding:18px 0 0}
+.breadcrumb a{color:var(--slate)}
+.bib-header{padding:18px 0 26px;border-bottom:1px solid var(--rule)}
+.bib-header .vol{font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.bib-title{font-family:var(--serif);font-weight:600;font-size:clamp(1.6rem,3.2vw,2.3rem);line-height:1.2;margin:8px 0 12px}
+.bib-meta{display:grid;grid-template-columns:170px 1fr;gap:6px 16px;margin:14px 0 0;font-size:.95rem}
+.bib-meta dt{color:var(--slate);font-weight:600}
+.bib-meta dd{margin:0}
+.abstract{font-family:var(--serif);font-size:1.05rem}
+pre.bibtex{background:#f3f1eb;border:1px solid var(--rule);padding:14px 16px;overflow-x:auto;font-family:var(--mono);font-size:.82rem;line-height:1.55;margin:0}
+.receipt{background:var(--white);border:1px solid var(--rule);padding:14px 16px}
+.receipt dt{font-size:.76rem;letter-spacing:.1em;text-transform:uppercase;color:var(--slate);font-weight:700;margin-top:8px}
+.receipt dt:first-child{margin-top:0}
+.receipt dd{margin:2px 0 0}
+
+/* Footer */
+footer{background:var(--white);border-top:3px double var(--gold);padding:30px 0 36px;font-size:.9rem;color:var(--slate)}
+footer h2{font-size:1.15rem;margin-bottom:10px}
+footer .cols{display:grid;grid-template-columns:1.3fr 1fr;gap:26px}
+footer address{font-style:normal;line-height:1.7}
+footer a{color:var(--navy)}
+
+@media (max-width:860px){
+  .grid-4{grid-template-columns:1fr 1fr}
+}
+@media (max-width:680px){
+  .grid-2,.grid-4,footer .cols{grid-template-columns:1fr}
+  .mast-main{gap:14px;padding:20px 0 16px}
+  .emblem{width:56px;height:56px}
+  .mast-title{overflow-wrap:break-word}
+  .bib-meta{grid-template-columns:1fr;gap:0}
+  .bib-meta dt{margin-top:8px}
+  .mast-top{flex-direction:column;align-items:flex-start;gap:2px}
+}
+@media print{
+  .nav,.btn-row,.skip{display:none}
+  body{background:#fff}
+}
+tr.total-row td{font-weight:700;background:#f8f7f3;border-top:2px solid var(--rule-strong)}
+
+/* Full PIOLCJC logo lockup */
+.mast-main{display:block;position:relative}
+.mast-lockup{display:block;max-width:920px;width:100%;margin:0 auto;background:transparent;text-decoration:none}
+.mast-lockup img{max-width:100%;width:100%;height:auto;display:block;background:transparent}
+.mast-lockup:focus-visible{outline:2px solid var(--navy);outline-offset:5px}
+.mast-details{margin-top:14px;max-width:920px;margin-left:auto;margin-right:auto}
+.mast-details .mast-sub{margin-top:0}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);clip-path:inset(50%);white-space:nowrap;border:0}
+@media (max-width:680px){
+  .mast-details{margin-top:12px}
+  .mast-details .mast-sub{font-size:.95rem}
+}

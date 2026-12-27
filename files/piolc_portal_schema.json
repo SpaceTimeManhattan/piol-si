@@ -1,0 +1,1091 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://unifiedfieldsystems.com/piolc/v1/piolc_portal_schema.json",
+  "title": "PIOLCJC Public Portal Schema v1.0",
+  "description": "Machine-readable schema for Proceedings of the Interdomain Omni-Logic Colloquium Journal & Conference (PIOLCJC) submissions, Two-Track review receipts, and Public Counterexample Docket entries. Aligned with HEXAD-SPR v1.0 (registry HEXAD-SPR-STANDARD-QA-REGISTRY-v1.0). Exact counts only; no manufactured validity percentage.",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/submission"
+    },
+    {
+      "$ref": "#/$defs/reviewReceipt"
+    },
+    {
+      "$ref": "#/$defs/counterexampleDocketEntry"
+    },
+    {
+      "$ref": "#/$defs/ledgerEntry"
+    },
+    {
+      "$ref": "#/$defs/replayReceipt"
+    }
+  ],
+  "$defs": {
+    "sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "orcid": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{4}-[0-9]{4}-[0-9]{3}[0-9X]$"
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "verdict": {
+      "enum": [
+        "PASS",
+        "FAIL",
+        "UNDERDEFINED",
+        "NOT_TESTED"
+      ]
+    },
+    "evidenceClass": {
+      "enum": [
+        "FORMAL_PROOF",
+        "EXHAUSTIVE_FINITE",
+        "NUMERICAL",
+        "EMPIRICAL",
+        "ASSERTION"
+      ]
+    },
+    "track1Status": {
+      "enum": [
+        "SYNTHETIC_VERIFIED",
+        "SYNTHETIC_REVIEW_PENDING",
+        "DESK_REJECTED_TRACK1",
+        "RETURNED_FOR_VECTOR_PDF"
+      ]
+    },
+    "track2Status": {
+      "enum": [
+        "AWAITING_HUMAN_REVIEW",
+        "HUMAN_REVIEWED"
+      ]
+    },
+    "syntheticRoleId": {
+      "enum": [
+        "HEXAD-SPR-R01",
+        "HEXAD-SPR-R02",
+        "HEXAD-SPR-R03",
+        "HEXAD-SPR-R04",
+        "HEXAD-SPR-R05",
+        "HEXAD-SPR-R06"
+      ]
+    },
+    "coreDomain": {
+      "enum": [
+        "Mathematics",
+        "Logic",
+        "Physics",
+        "Chemistry",
+        "Biology",
+        "Psychology",
+        "Psycholinguistics",
+        "Computational / Super Intelligence (SI)",
+        "Engineering",
+        "Finance / Economics",
+        "Philosophy"
+      ]
+    },
+    "gatedExtension": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "extension_id",
+        "domain",
+        "status",
+        "gate"
+      ],
+      "properties": {
+        "extension_id": {
+          "const": "EXT-MED-INTRATUMORAL"
+        },
+        "domain": {
+          "const": "Medical / Intratumoral"
+        },
+        "status": {
+          "const": "GATED"
+        },
+        "gate": {
+          "const": "BepiColombo empirical verification gate"
+        }
+      }
+    },
+    "publicationType": {
+      "enum": [
+        "PROTOCOL_STANDARD",
+        "COLLOQUIUM_PREPRINT_VERIFICATION_MONOGRAPH",
+        "PIOLC_PUBLICATION",
+        "FOUNDING_CHARTER"
+      ]
+    },
+    "fileRecord": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "path",
+        "bytes",
+        "sha256"
+      ],
+      "properties": {
+        "path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "bytes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "role": {
+          "enum": [
+            "MANUSCRIPT",
+            "FIGURE",
+            "CODE",
+            "DATA",
+            "PROOF",
+            "CLAIM_REGISTER",
+            "MANIFEST",
+            "REVIEW_REPORT",
+            "RECEIPT",
+            "OTHER"
+          ]
+        }
+      }
+    },
+    "person": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "orcid": {
+          "$ref": "#/$defs/orcid"
+        },
+        "affiliation": {
+          "type": "string"
+        }
+      }
+    },
+    "externalReviewDisclosure": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "under_external_review"
+      ],
+      "properties": {
+        "under_external_review": {
+          "type": "boolean"
+        },
+        "venue": {
+          "type": "string"
+        },
+        "submission_number": {
+          "type": "string"
+        },
+        "submitted_date": {
+          "type": "string",
+          "format": "date"
+        },
+        "external_status": {
+          "enum": [
+            "SUBMITTED",
+            "UNDER_REVIEW",
+            "ACCEPTED",
+            "PUBLISHED",
+            "DECLINED",
+            "WITHDRAWN",
+            "NOT_APPLICABLE"
+          ]
+        },
+        "compatibility_statement": {
+          "type": "string",
+          "description": "States that the PIOLCJC Colloquium Preprint & Verification Monograph is not exclusive journal publication and does not interfere with the external review."
+        }
+      }
+    },
+    "claim": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "claim_id",
+        "statement",
+        "evidence_class",
+        "verdict"
+      ],
+      "properties": {
+        "claim_id": {
+          "type": "string",
+          "pattern": "^CLM-[0-9]+$"
+        },
+        "statement": {
+          "type": "string",
+          "minLength": 1
+        },
+        "location": {
+          "type": "string",
+          "description": "Page and equation citation."
+        },
+        "domain": {
+          "$ref": "#/$defs/coreDomain"
+        },
+        "evidence_class": {
+          "$ref": "#/$defs/evidenceClass"
+        },
+        "verdict": {
+          "$ref": "#/$defs/verdict"
+        },
+        "numerator": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "denominator": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "blocking": {
+          "type": "boolean"
+        },
+        "priority": {
+          "enum": [
+            "P0",
+            "P1",
+            "P2"
+          ]
+        },
+        "preserved_negative_result": {
+          "type": "boolean"
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    },
+    "claimRegister": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "claims",
+        "verdict_counts",
+        "evidence_class_counts"
+      ],
+      "properties": {
+        "claims": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/claim"
+          }
+        },
+        "verdict_counts": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "PASS",
+            "FAIL",
+            "UNDERDEFINED",
+            "NOT_TESTED"
+          ],
+          "properties": {
+            "PASS": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "FAIL": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "UNDERDEFINED": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "NOT_TESTED": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        },
+        "evidence_class_counts": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "FORMAL_PROOF",
+            "EXHAUSTIVE_FINITE",
+            "NUMERICAL",
+            "EMPIRICAL",
+            "ASSERTION"
+          ],
+          "properties": {
+            "FORMAL_PROOF": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "EXHAUSTIVE_FINITE": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "NUMERICAL": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "EMPIRICAL": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "ASSERTION": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        },
+        "manufactured_validity_percentage": {
+          "const": false
+        }
+      }
+    },
+    "submission": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "record_type",
+        "submission_id",
+        "title",
+        "authors",
+        "declared_domains",
+        "manuscript",
+        "claim_register_file",
+        "reproducibility_manifest_file",
+        "front_page_falsification_gates",
+        "external_review_disclosure",
+        "publication_type",
+        "standard_version"
+      ],
+      "properties": {
+        "record_type": {
+          "const": "PIOLC_SUBMISSION"
+        },
+        "submission_id": {
+          "type": "string",
+          "pattern": "^PIOLC-SUB-[0-9]{4}-[0-9]{4,}$"
+        },
+        "standard_version": {
+          "const": "HEXAD-SPR v1.0"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "authors": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/person"
+          }
+        },
+        "submitter_type": {
+          "enum": [
+            "FOUNDING_INSTITUTION",
+            "EXTERNAL_RESEARCHER"
+          ]
+        },
+        "declared_domains": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/coreDomain"
+          }
+        },
+        "declared_gated_extensions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/gatedExtension"
+          }
+        },
+        "manuscript": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "filename",
+            "bytes",
+            "sha256",
+            "page_count",
+            "vector_pdf"
+          ],
+          "properties": {
+            "filename": {
+              "type": "string"
+            },
+            "bytes": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "sha256": {
+              "$ref": "#/$defs/sha256"
+            },
+            "page_count": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "vector_pdf": {
+              "type": "boolean",
+              "description": "Declared by submitter; confirmed by DSG-1."
+            }
+          }
+        },
+        "figures": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/fileRecord"
+          }
+        },
+        "bundle_files": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/fileRecord"
+          }
+        },
+        "claim_register_file": {
+          "$ref": "#/$defs/fileRecord"
+        },
+        "reproducibility_manifest_file": {
+          "$ref": "#/$defs/fileRecord"
+        },
+        "front_page_falsification_gates": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "external_review_disclosure": {
+          "$ref": "#/$defs/externalReviewDisclosure"
+        },
+        "publication_type": {
+          "$ref": "#/$defs/publicationType"
+        },
+        "author_conflict_of_interest_disclosure": {
+          "type": "string"
+        },
+        "received_at": {
+          "$ref": "#/$defs/timestamp"
+        }
+      }
+    },
+    "deskScreenGate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "gate_id",
+        "name",
+        "result"
+      ],
+      "properties": {
+        "gate_id": {
+          "enum": [
+            "DSG-1",
+            "DSG-2"
+          ]
+        },
+        "name": {
+          "enum": [
+            "Mandatory Vector PDF Gate",
+            "Executable Reproducibility Desk-Reject Gate"
+          ]
+        },
+        "result": {
+          "enum": [
+            "PASS",
+            "FAIL"
+          ]
+        },
+        "failing_check": {
+          "type": "string"
+        },
+        "scope_rejection": {
+          "const": false,
+          "description": "Crossing disciplinary boundaries is never a ground for desk rejection."
+        }
+      }
+    },
+    "hexadSweep": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "scan_categories",
+        "passes_per_category",
+        "total_passes",
+        "count_grid_6x6",
+        "deduplicated_total"
+      ],
+      "properties": {
+        "scan_categories": {
+          "const": 6
+        },
+        "passes_per_category": {
+          "const": 6
+        },
+        "total_passes": {
+          "const": 36
+        },
+        "count_grid_6x6": {
+          "type": "array",
+          "minItems": 6,
+          "maxItems": 6,
+          "items": {
+            "type": "array",
+            "minItems": 6,
+            "maxItems": 6,
+            "items": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        },
+        "deduplicated_total": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "code_run_before_judgment": {
+          "const": true
+        }
+      }
+    },
+    "mutationControls": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "mutations_injected",
+        "mutations_detected"
+      ],
+      "properties": {
+        "mutations_injected": {
+          "const": 5
+        },
+        "mutations_detected": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5
+        },
+        "required_detections": {
+          "const": 5
+        }
+      }
+    },
+    "syntheticReviewerReport": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "role_id",
+        "role_name",
+        "report_sha256",
+        "isolated",
+        "findings"
+      ],
+      "properties": {
+        "role_id": {
+          "$ref": "#/$defs/syntheticRoleId"
+        },
+        "role_name": {
+          "enum": [
+            "Formal algebra / logic",
+            "Dimensional / covariance",
+            "Recursion / reversibility",
+            "Spectral / geometry",
+            "Computational reproducibility",
+            "Novelty / adversarial evidence"
+          ]
+        },
+        "report_sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "isolated": {
+          "const": true
+        },
+        "findings": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "finding",
+              "verdict"
+            ],
+            "properties": {
+              "finding": {
+                "type": "string"
+              },
+              "verdict": {
+                "$ref": "#/$defs/verdict"
+              },
+              "claim_id": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "dissent_items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "published_openly": {
+          "const": true
+        }
+      }
+    },
+    "humanReview": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "reviewer_name",
+        "orcid",
+        "board_role",
+        "conflict_of_interest_disclosure",
+        "review_text",
+        "signed",
+        "date",
+        "separated_from_author_roster",
+        "separated_from_synthetic_roles"
+      ],
+      "properties": {
+        "reviewer_name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "orcid": {
+          "$ref": "#/$defs/orcid"
+        },
+        "affiliation": {
+          "type": "string"
+        },
+        "board_role": {
+          "enum": [
+            "EDITOR",
+            "ADVISOR",
+            "EXTERNAL_REVIEWER"
+          ]
+        },
+        "conflict_of_interest_disclosure": {
+          "type": "string",
+          "minLength": 1
+        },
+        "review_text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "recommendation": {
+          "enum": [
+            "ACCEPT",
+            "MINOR_REVISION",
+            "MAJOR_REVISION",
+            "REJECT"
+          ]
+        },
+        "signed": {
+          "const": true
+        },
+        "signature": {
+          "type": "string"
+        },
+        "date": {
+          "type": "string",
+          "format": "date"
+        },
+        "review_sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "separated_from_author_roster": {
+          "const": true
+        },
+        "separated_from_synthetic_roles": {
+          "const": true
+        },
+        "anonymous": {
+          "const": false
+        }
+      }
+    },
+    "reviewReceipt": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "record_type",
+        "receipt_id",
+        "submission_id",
+        "submission_sha256",
+        "track_1",
+        "track_2",
+        "receipt_sha256"
+      ],
+      "properties": {
+        "record_type": {
+          "const": "PIOLC_TWO_TRACK_REVIEW_RECEIPT"
+        },
+        "receipt_id": {
+          "type": "string"
+        },
+        "submission_id": {
+          "type": "string"
+        },
+        "submission_sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "track_1": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "track",
+            "status",
+            "desk_screen_gates",
+            "synthetic_reviewer_reports"
+          ],
+          "properties": {
+            "track": {
+              "const": "Track 1 - Automated Synthetic Peer Review (HEXAD-SPR v1.0)"
+            },
+            "status": {
+              "$ref": "#/$defs/track1Status"
+            },
+            "desk_screen_gates": {
+              "type": "array",
+              "minItems": 2,
+              "maxItems": 2,
+              "items": {
+                "$ref": "#/$defs/deskScreenGate"
+              }
+            },
+            "hexad_6x6_sweep": {
+              "$ref": "#/$defs/hexadSweep"
+            },
+            "mutation_controls": {
+              "$ref": "#/$defs/mutationControls"
+            },
+            "clean_room_execution": {
+              "enum": [
+                "PASS",
+                "FAIL",
+                "NOT_TESTED"
+              ]
+            },
+            "claim_register": {
+              "$ref": "#/$defs/claimRegister"
+            },
+            "synthetic_reviewer_reports": {
+              "type": "array",
+              "maxItems": 6,
+              "items": {
+                "$ref": "#/$defs/syntheticReviewerReport"
+              }
+            },
+            "reproducibility_manifest_sha256": {
+              "$ref": "#/$defs/sha256"
+            }
+          }
+        },
+        "track_2": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "track",
+            "status",
+            "reviews"
+          ],
+          "properties": {
+            "track": {
+              "const": "Track 2 - Human Editorial & Advisory Peer Review Board"
+            },
+            "status": {
+              "$ref": "#/$defs/track2Status"
+            },
+            "registry_equivalent_label": {
+              "enum": [
+                "AWAITING_HUMAN_REVIEW",
+                "HUMAN_REVIEW_COMPLETED"
+              ]
+            },
+            "reviews": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/humanReview"
+              }
+            }
+          },
+          "if": {
+            "properties": {
+              "status": {
+                "const": "HUMAN_REVIEWED"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "reviews": {
+                "minItems": 1
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "reviews": {
+                "maxItems": 0
+              }
+            }
+          }
+        },
+        "unedited": {
+          "const": true
+        },
+        "receipt_sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "ledger_entry_hash": {
+          "$ref": "#/$defs/sha256"
+        }
+      }
+    },
+    "counterexampleDocketEntry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "record_type",
+        "counterexample_id",
+        "target_paper_id",
+        "target_claim_id",
+        "submitter_credit_name",
+        "counterexample_code",
+        "docket_status",
+        "filed_at"
+      ],
+      "properties": {
+        "record_type": {
+          "const": "PIOLC_COUNTEREXAMPLE_DOCKET_ENTRY"
+        },
+        "counterexample_id": {
+          "type": "string",
+          "pattern": "^PIOLC-CE-[0-9]{4}-[0-9]{4,}$"
+        },
+        "target_paper_id": {
+          "type": "string"
+        },
+        "target_paper_sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "target_claim_id": {
+          "type": "string"
+        },
+        "submitter_credit_name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "submitter_orcid": {
+          "$ref": "#/$defs/orcid"
+        },
+        "description": {
+          "type": "string"
+        },
+        "counterexample_code": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/fileRecord"
+          }
+        },
+        "docket_status": {
+          "enum": [
+            "FILED",
+            "REPLAYED",
+            "CONFIRMED",
+            "NOT_CONFIRMED",
+            "LOGGED_AND_CREDITED"
+          ]
+        },
+        "replay_receipt_sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "track_1_assessment": {
+          "type": "string"
+        },
+        "track_2_assessment": {
+          "type": "string"
+        },
+        "outcome_reason": {
+          "type": "string"
+        },
+        "original_claim_verdict": {
+          "$ref": "#/$defs/verdict"
+        },
+        "updated_claim_verdict": {
+          "$ref": "#/$defs/verdict"
+        },
+        "permanently_logged": {
+          "type": "boolean"
+        },
+        "credited": {
+          "type": "boolean"
+        },
+        "filed_at": {
+          "$ref": "#/$defs/timestamp"
+        },
+        "ledger_entry_hash": {
+          "$ref": "#/$defs/sha256"
+        }
+      }
+    },
+    "ledgerEntry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "record_type",
+        "entry_index",
+        "entry_type",
+        "subject_id",
+        "artifact_sha256",
+        "timestamp",
+        "previous_entry_hash",
+        "entry_hash"
+      ],
+      "properties": {
+        "record_type": {
+          "const": "PIOLC_LEDGER_ENTRY"
+        },
+        "entry_index": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "entry_type": {
+          "enum": [
+            "SUBMISSION",
+            "DESK_SCREEN",
+            "TRACK1_RECEIPT",
+            "SYNTHETIC_REVIEWER_REPORT",
+            "TRACK2_REVIEW",
+            "PUBLICATION",
+            "COUNTEREXAMPLE",
+            "VERDICT_UPDATE",
+            "CORRECTION"
+          ]
+        },
+        "subject_id": {
+          "type": "string"
+        },
+        "artifact_sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "timestamp": {
+          "$ref": "#/$defs/timestamp"
+        },
+        "previous_entry_hash": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/sha256"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "entry_hash": {
+          "$ref": "#/$defs/sha256"
+        },
+        "references_entry_hash": {
+          "$ref": "#/$defs/sha256"
+        },
+        "append_only": {
+          "const": true
+        }
+      }
+    },
+    "replayReceipt": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "record_type",
+        "command",
+        "bundle_id",
+        "manifest_check",
+        "desk_screen_gates",
+        "verdict_counts",
+        "exit_status"
+      ],
+      "properties": {
+        "record_type": {
+          "const": "PIOLC_REPLAY_RECEIPT"
+        },
+        "command": {
+          "type": "string",
+          "pattern": "^piolc verify .+"
+        },
+        "bundle_id": {
+          "type": "string"
+        },
+        "manifest_check": {
+          "enum": [
+            "PASS",
+            "FAIL"
+          ]
+        },
+        "desk_screen_gates": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/deskScreenGate"
+          }
+        },
+        "hexad_6x6_sweep": {
+          "$ref": "#/$defs/hexadSweep"
+        },
+        "mutation_controls": {
+          "$ref": "#/$defs/mutationControls"
+        },
+        "verdict_counts": {
+          "$ref": "#/$defs/claimRegister/properties/verdict_counts"
+        },
+        "mismatches": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "exit_status": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "receipt_sha256": {
+          "$ref": "#/$defs/sha256"
+        }
+      }
+    }
+  },
+  "x-publication": {
+    "official_title": "Proceedings of the Interdomain Omni-Logic Colloquium Journal & Conference (PIOLCJC)",
+    "acronym": "PIOLCJC",
+    "former_masthead": "Proceedings of the Interdomain Omni-Logic Colloquium (PIOLC)",
+    "publisher": "Unified Field Systems LLC",
+    "founder": "Jered McClain",
+    "founder_orcid": "0009-0005-6185-3749",
+    "portal": "https://omnilogician.si/",
+    "stable_charter_urls": [
+      "https://omnilogician.si/vol1/piolc-charter/",
+      "https://omnilogician.si/vol1/piolcjc-charter/"
+    ],
+    "identifier_note": "Machine identifiers that begin with PIOLC (record_type constants, submission and counterexample ID patterns, the /api/piolc/v1 base path and the piolc verify command) are stable identifiers and are unchanged by the PIOLCJC masthead update."
+  },
+  "x-dual-journal-incumbent-conference-model": {
+    "name": "Dual Journal & Incumbent Conference Track",
+    "policy": "Every submission accepted through the PIOLCJC review tracks receives both a formal journal publication in Proceedings of the Interdomain Omni-Logic Colloquium Journal & Conference and an incumbent conference proceedings and presentation credit in the annual Interdomain Omni-Logic Colloquium Conference.",
+    "journal_record": "Formal journal publication in Proceedings of the Interdomain Omni-Logic Colloquium Journal & Conference",
+    "conference_record": "Incumbent conference proceedings and presentation credit in the annual Interdomain Omni-Logic Colloquium Conference",
+    "crossref_doi_registration": "Administered under Unified Field Systems LLC; covers both journal articles and conference proceedings records. No DOI is assigned until the Crossref DOI prefix is issued.",
+    "review_status_rule": "Both records carry the Track 1 and Track 2 status tags side by side; Track 1 SYNTHETIC_VERIFIED never implies Track 2 HUMAN_REVIEWED.",
+    "preprint_rule": "A Colloquium Preprint & Verification Monograph is not an accepted submission and does not receive the dual credit until it is accepted through the PIOLCJC review tracks."
+  }
+}

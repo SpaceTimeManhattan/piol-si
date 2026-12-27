@@ -1,0 +1,688 @@
+{
+  "manifest": "HEXAD-SPR Interdomain Omni-Logic Standard Verification Protocol v1.0 reproducibility manifest",
+  "publication_masthead": "Proceedings of the Interdomain Omni-Logic Colloquium (PIOLC)",
+  "publication_masthead_subtitle": "Human & Synthetic Peer Review Standard (HEXAD-SPR v1.0)",
+  "generated": "2026-12-25 America/New_York",
+  "hash_algorithm": "SHA-256",
+  "deliverables": [
+    {
+      "file": "HEXAD_SPR_STANDARD_QA_REGISTRY.json",
+      "path": "/workspace/hexad_spr_standard/HEXAD_SPR_STANDARD_QA_REGISTRY.json",
+      "bytes": 1021558,
+      "sha256": "6797d958adb5ce78b0c6015551bbbbbca04e42159c7370a5e7184b0ea1e4d925"
+    },
+    {
+      "file": "HEXAD_SPR_STANDARD_QA_REGISTRY.md",
+      "path": "/workspace/hexad_spr_standard/HEXAD_SPR_STANDARD_QA_REGISTRY.md",
+      "bytes": 722305,
+      "sha256": "27545c05daa5ea40d8727cc527c1159963e06aa183ed5b61284ef98b5a11bbfe"
+    },
+    {
+      "file": "HEXAD_SPR_STANDARD_APPENDIX.tex",
+      "path": "/workspace/hexad_spr_standard/HEXAD_SPR_STANDARD_APPENDIX.tex",
+      "bytes": 277048,
+      "sha256": "d8773f28cd19c3dac2f22dbb967fe65e9035c12e8889880d7318b65eec7d54b8"
+    },
+    {
+      "file": "HEXAD_SPR_STANDARD_APPENDIX.pdf",
+      "path": "/workspace/hexad_spr_standard/HEXAD_SPR_STANDARD_APPENDIX.pdf",
+      "bytes": 221756,
+      "sha256": "dc6d34fa65209d88e80bce85a3300fd1fce736cd3b56e9d90962c1bc3094e518"
+    }
+  ],
+  "appendix_pdf_pages": 37,
+  "counts": {
+    "verification_questions_total": 132,
+    "by_complexity_tier": {
+      "Tier 1: Packaging, Integrity & Replay": 28,
+      "Tier 2: Claim Governance, Regressions & Role Separation": 44,
+      "Tier 3: Algorithmic, Benchmark, Security & Mutation Stress Tests": 14,
+      "Tier 4: Deep Mathematics, Formal Proofs & Physics/Empirical Boundaries": 46
+    },
+    "by_protocol_block": {
+      "Tier 1: Packaging, Integrity & Replay": 19,
+      "Tier 2: Claim Governance, Regressions & Role Separation": 18,
+      "Tier 3: Algorithmic, Benchmark, Security & Mutation Stress Tests": 14,
+      "Tier 4: Deep Mathematics, Formal Proofs & Physics/Empirical Boundaries": 42,
+      "Cookie Tush OS v2 / TotalIntellect.si 6x6 Sweep & Ingestion Gate": 9,
+      "Cookie Tush OS v2 / TotalIntellect.si evidence and verdict rules": 3,
+      "Cookie Tush OS v2 / TotalIntellect.si HEXAD gate layer (M24)": 10,
+      "Cookie Tush OS v2 / TotalIntellect.si admissibility checks (CT-90 twelve + v2 predicates)": 17
+    },
+    "cookie_tush_totalintellect_gate_block_entries_mapped_into_tiers": 39,
+    "by_source_tag_entries_may_carry_multiple_tags": {
+      "HEXAD-R1": 42,
+      "HEXAD-R2": 16,
+      "HEXAD-R3": 26,
+      "HEXAD-R4": 24,
+      "HEXAD-R5": 27,
+      "HEXAD-R6": 25,
+      "2880-HEXAD-SPR": 30,
+      "CookieTush-OS-v2 / TotalIntellect.si": 39
+    },
+    "by_source_group_distinct_entries_an_entry_grounded_in_several_groups_is_counted_in_each": {
+      "HEXAD R1-R6": 71,
+      "2880 Scan + HEXAD-SPR": 30,
+      "Cookie Tush OS v2 / TotalIntellect.si": 39
+    },
+    "by_evidence_class": {
+      "EXHAUSTIVE_FINITE": 51,
+      "ASSERTION": 55,
+      "NUMERICAL": 8,
+      "FORMAL_PROOF": 16,
+      "EMPIRICAL": 2
+    },
+    "totalintellect_si_recorded_qa": {
+      "canon_qa_base_questions": 217,
+      "canon_qa_clean": 210,
+      "canon_qa_flagged": 7,
+      "canon_qa_by_area": {
+        "sexa": 20,
+        "jered": 15,
+        "ufs_brands": 10,
+        "jesus": 22,
+        "religion": 23,
+        "anunnaki": 19,
+        "swaruu": 25,
+        "darkfleet": 23,
+        "ufo": 23,
+        "gravity": 15,
+        "beta_cases": 14,
+        "mercury": 8
+      },
+      "live_asks": 3
+    },
+    "verification_by_domain": {
+      "Mathematics": 27,
+      "Logic": 46,
+      "Physics": 15,
+      "Chemistry": 0,
+      "Biology": 0,
+      "Psychology": 0,
+      "Psycholinguistics": 2,
+      "Computational / Super Intelligence (SI)": 30,
+      "Engineering": 12,
+      "Finance / Economics": 0,
+      "Philosophy": 0
+    },
+    "totalintellect_si_recorded_qa_by_domain": {
+      "Mathematics": 10,
+      "Logic": 166,
+      "Physics": 17,
+      "Chemistry": 1,
+      "Biology": 4,
+      "Psychology": 1,
+      "Psycholinguistics": 10,
+      "Computational / Super Intelligence (SI)": 0,
+      "Engineering": 6,
+      "Finance / Economics": 0,
+      "Philosophy": 5
+    }
+  },
+  "core_domains": [
+    "Mathematics",
+    "Logic",
+    "Physics",
+    "Chemistry",
+    "Biology",
+    "Psychology",
+    "Psycholinguistics",
+    "Computational / Super Intelligence (SI)",
+    "Engineering",
+    "Finance / Economics",
+    "Philosophy"
+  ],
+  "eleven_domain_interdomain_matrix": [
+    {
+      "axis_number": 1,
+      "domain": "Mathematics",
+      "verification_questions": 27,
+      "verification_by_tier": {
+        "Tier 3": 1,
+        "Tier 4": 26
+      },
+      "totalintellect_si_recorded_qa": 10,
+      "total_baseline_qa": 37,
+      "baseline_status": "Baseline recorded"
+    },
+    {
+      "axis_number": 2,
+      "domain": "Logic",
+      "verification_questions": 46,
+      "verification_by_tier": {
+        "Tier 2": 41,
+        "Tier 4": 5
+      },
+      "totalintellect_si_recorded_qa": 166,
+      "total_baseline_qa": 212,
+      "baseline_status": "Baseline recorded"
+    },
+    {
+      "axis_number": 3,
+      "domain": "Physics",
+      "verification_questions": 15,
+      "verification_by_tier": {
+        "Tier 4": 15
+      },
+      "totalintellect_si_recorded_qa": 17,
+      "total_baseline_qa": 32,
+      "baseline_status": "Baseline recorded"
+    },
+    {
+      "axis_number": 4,
+      "domain": "Chemistry",
+      "verification_questions": 0,
+      "verification_by_tier": {},
+      "totalintellect_si_recorded_qa": 1,
+      "total_baseline_qa": 1,
+      "baseline_status": "0 baseline verification questions; standard domain-gate placeholder slot; 1 recorded TotalIntellect.si Q&A."
+    },
+    {
+      "axis_number": 5,
+      "domain": "Biology",
+      "verification_questions": 0,
+      "verification_by_tier": {},
+      "totalintellect_si_recorded_qa": 4,
+      "total_baseline_qa": 4,
+      "baseline_status": "0 baseline verification questions; standard domain-gate placeholder slot; 4 recorded TotalIntellect.si Q&As."
+    },
+    {
+      "axis_number": 6,
+      "domain": "Psychology",
+      "verification_questions": 0,
+      "verification_by_tier": {},
+      "totalintellect_si_recorded_qa": 1,
+      "total_baseline_qa": 1,
+      "baseline_status": "0 baseline verification questions; standard domain-gate placeholder slot; 1 recorded TotalIntellect.si Q&A."
+    },
+    {
+      "axis_number": 7,
+      "domain": "Psycholinguistics",
+      "verification_questions": 2,
+      "verification_by_tier": {
+        "Tier 1": 1,
+        "Tier 2": 1
+      },
+      "totalintellect_si_recorded_qa": 10,
+      "total_baseline_qa": 12,
+      "baseline_status": "Baseline recorded"
+    },
+    {
+      "axis_number": 8,
+      "domain": "Computational / Super Intelligence (SI)",
+      "verification_questions": 30,
+      "verification_by_tier": {
+        "Tier 1": 15,
+        "Tier 2": 2,
+        "Tier 3": 13
+      },
+      "totalintellect_si_recorded_qa": 0,
+      "total_baseline_qa": 30,
+      "baseline_status": "Baseline recorded; 0 recorded TotalIntellect.si Q&As tagged to this domain"
+    },
+    {
+      "axis_number": 9,
+      "domain": "Engineering",
+      "verification_questions": 12,
+      "verification_by_tier": {
+        "Tier 1": 12
+      },
+      "totalintellect_si_recorded_qa": 6,
+      "total_baseline_qa": 18,
+      "baseline_status": "Baseline recorded"
+    },
+    {
+      "axis_number": 10,
+      "domain": "Finance / Economics",
+      "verification_questions": 0,
+      "verification_by_tier": {},
+      "totalintellect_si_recorded_qa": 0,
+      "total_baseline_qa": 0,
+      "baseline_status": "0 baseline verified items; standard domain-gate placeholder slot for future manuscripts in this domain."
+    },
+    {
+      "axis_number": 11,
+      "domain": "Philosophy",
+      "verification_questions": 0,
+      "verification_by_tier": {},
+      "totalintellect_si_recorded_qa": 5,
+      "total_baseline_qa": 5,
+      "baseline_status": "0 baseline verification questions; standard domain-gate placeholder slot; 5 recorded TotalIntellect.si Q&As."
+    }
+  ],
+  "conditional_gated_domain_extensions": [
+    {
+      "extension_id": "EXT-MED-INTRATUMORAL",
+      "domain": "Medical / Intratumoral",
+      "track": "SEXA Intratumoral Admissibility track",
+      "classification": "Conditional / Gated Domain Extension",
+      "gate": "BepiColombo empirical verification gate",
+      "status": "GATED - contingent on the BepiColombo empirical verification gate; not unlocked and not claimed validated ahead of BepiColombo telemetry/verification.",
+      "boundary": "No Medical / Intratumoral claim may be presented as unlocked, empirically verified, clinically validated, or physically validated before the BepiColombo empirical verification gate is passed. A computational PASS is not a physical or clinical validation.",
+      "baseline_verification_questions": 0,
+      "baseline_note": "0 baseline verified Q&As for this extension in the audited sources (HEXAD Rounds 1-6, 2880 Scan + HEXAD-SPR, Cookie Tush OS v2 / TotalIntellect.si). No baseline answers are fabricated.",
+      "placeholder_slot": "Standard domain-gate placeholder slot for future Medical / Intratumoral manuscripts, to be opened only after the BepiColombo empirical verification gate.",
+      "related_record": "/workspace/handoffs/SEXA-ONCOLOGY-COOKIETUSH-STATE-v1.txt (header lock: 'DO NOT call any computational PASS a physical or clinical validation'; proposal framing: 'not a claim of demonstrated cancer removal')."
+    }
+  ],
+  "track_1_desk_screen_gates": {
+    "name": "Track 1 Desk-Screen Gates",
+    "placement": "Protocol overview",
+    "gates": [
+      {
+        "gate_id": "DSG-1",
+        "name": "Mandatory Vector PDF Gate",
+        "rule": "Every submission and technical figure loaded under PIOLC must be delivered in crisp vector PDF (no blurry rasterized figures or unsearchable flat scans).",
+        "effect": "A submission or technical figure that is not a crisp vector PDF does not pass this Track 1 desk screen."
+      },
+      {
+        "gate_id": "DSG-2",
+        "name": "Executable Reproducibility Desk-Reject Gate",
+        "rule": "Any paper that is not properly coded, fails clean-room execution, fails the HEXAD 6x6 code sweep, or fails 5-of-5 mutation-detection negative controls is automatically desk-rejected at Track 1 before reaching Track 2 human editors.",
+        "not_a_ground": "Papers are never desk-rejected solely for crossing disciplinary boundaries."
+      }
+    ],
+    "disciplinary_boundary_rule": "Crossing disciplinary boundaries is not, by itself, a ground for desk rejection."
+  },
+  "domain_reassignment_8_core": {
+    "date": "2026-12-25",
+    "changes": [
+      {
+        "qa_id": "HSPR-T3-007",
+        "from": "Logic",
+        "to": "Mathematics"
+      },
+      {
+        "qa_id": "HSPR-T4-001",
+        "from": "Logic",
+        "to": "Mathematics"
+      },
+      {
+        "qa_id": "HSPR-T4-002",
+        "from": "Logic",
+        "to": "Mathematics"
+      },
+      {
+        "qa_id": "HSPR-T4-003",
+        "from": "Logic",
+        "to": "Mathematics"
+      },
+      {
+        "qa_id": "HSPR-T4-004",
+        "from": "Logic",
+        "to": "Mathematics"
+      },
+      {
+        "qa_id": "HSPR-T4-005",
+        "from": "Logic",
+        "to": "Mathematics"
+      },
+      {
+        "qa_id": "HSPR-T4-006",
+        "from": "Logic",
+        "to": "Mathematics"
+      },
+      {
+        "qa_id": "HSPR-T4-007",
+        "from": "Logic",
+        "to": "Mathematics"
+      },
+      {
+        "qa_id": "HSPR-T4-008",
+        "from": "Logic",
+        "to": "Mathematics"
+      },
+      {
+        "qa_id": "HSPR-T4-010",
+        "from": "Logic",
+        "to": "Mathematics"
+      },
+      {
+        "qa_id": "HSPR-T4-011",
+        "from": "Logic",
+        "to": "Mathematics"
+      },
+      {
+        "qa_id": "HSPR-T4-012",
+        "from": "Logic",
+        "to": "Mathematics"
+      },
+      {
+        "qa_id": "HSPR-T4-013",
+        "from": "Logic",
+        "to": "Mathematics"
+      },
+      {
+        "qa_id": "HSPR-T4-014",
+        "from": "Logic",
+        "to": "Mathematics"
+      },
+      {
+        "qa_id": "HSPR-T4-015",
+        "from": "Logic",
+        "to": "Mathematics"
+      },
+      {
+        "qa_id": "HSPR-T4-016",
+        "from": "Logic",
+        "to": "Mathematics"
+      },
+      {
+        "qa_id": "HSPR-T4-023",
+        "from": "Logic",
+        "to": "Mathematics"
+      },
+      {
+        "qa_id": "HSPR-T4-024",
+        "from": "Logic",
+        "to": "Mathematics"
+      },
+      {
+        "qa_id": "HSPR-T4-028",
+        "from": "Computational / Super Intelligence (SI)",
+        "to": "Mathematics"
+      },
+      {
+        "qa_id": "HSPR-T4-031",
+        "from": "Logic",
+        "to": "Mathematics"
+      },
+      {
+        "qa_id": "HSPR-T4-032",
+        "from": "Logic",
+        "to": "Mathematics"
+      },
+      {
+        "qa_id": "HSPR-T4-033",
+        "from": "Logic",
+        "to": "Mathematics"
+      },
+      {
+        "qa_id": "HSPR-T4-034",
+        "from": "Logic",
+        "to": "Mathematics"
+      },
+      {
+        "qa_id": "HSPR-T4-035",
+        "from": "Logic",
+        "to": "Mathematics"
+      },
+      {
+        "qa_id": "HSPR-T4-037",
+        "from": "Logic",
+        "to": "Mathematics"
+      },
+      {
+        "qa_id": "HSPR-T4-040",
+        "from": "Logic",
+        "to": "Mathematics"
+      },
+      {
+        "qa_id": "HSPR-T4-042",
+        "from": "Logic",
+        "to": "Mathematics"
+      },
+      {
+        "qa_id": "TI-CANON-001",
+        "from": "Logic",
+        "to": "Mathematics"
+      },
+      {
+        "qa_id": "TI-CANON-005",
+        "from": "Logic",
+        "to": "Mathematics"
+      },
+      {
+        "qa_id": "TI-CANON-006",
+        "from": "Logic",
+        "to": "Mathematics"
+      },
+      {
+        "qa_id": "TI-CANON-007",
+        "from": "Logic",
+        "to": "Mathematics"
+      },
+      {
+        "qa_id": "TI-CANON-011",
+        "from": "Logic",
+        "to": "Mathematics"
+      },
+      {
+        "qa_id": "TI-CANON-012",
+        "from": "Logic",
+        "to": "Mathematics"
+      },
+      {
+        "qa_id": "TI-CANON-013",
+        "from": "Logic",
+        "to": "Mathematics"
+      },
+      {
+        "qa_id": "TI-CANON-015",
+        "from": "Logic",
+        "to": "Mathematics"
+      },
+      {
+        "qa_id": "TI-CANON-016",
+        "from": "Logic",
+        "to": "Mathematics"
+      },
+      {
+        "qa_id": "TI-CANON-105",
+        "from": "Logic",
+        "to": "Mathematics"
+      },
+      {
+        "qa_id": "TI-CANON-115",
+        "from": "Psycholinguistics",
+        "to": "Philosophy"
+      },
+      {
+        "qa_id": "TI-CANON-184",
+        "from": "Logic",
+        "to": "Philosophy"
+      },
+      {
+        "qa_id": "TI-CANON-190",
+        "from": "Logic",
+        "to": "Philosophy"
+      },
+      {
+        "qa_id": "TI-CANON-192",
+        "from": "Logic",
+        "to": "Philosophy"
+      },
+      {
+        "qa_id": "TI-CANON-195",
+        "from": "Logic",
+        "to": "Philosophy"
+      }
+    ],
+    "philosophy_note": "No verification question has Philosophy as its primary subject (0). Five recorded TotalIntellect.si questions were reassigned to Philosophy: the four simulation/reality-ontology questions (TI-CANON-184, 190, 192, 195) and the consciousness question TI-CANON-115. Borderline items left in place: TI-CANON-017 (legitimacy of SEXA Math, publication-status framing), TI-CANON-072 and other God/religion questions (answered within the recorded narrative corpus), TI-CANON-116 (the matrix), TI-CANON-125 (time), HSPR-T2-040/041/044 (falsifiability and evidence governance, kept under Logic).",
+    "no_fabricated_entries": true
+  },
+  "domain_reassignment_11_core": {
+    "date": "2026-12-25",
+    "changes": [
+      {
+        "qa_id": "TI-CANON-132",
+        "from": "Psycholinguistics",
+        "to": "Biology"
+      },
+      {
+        "qa_id": "TI-CANON-146",
+        "from": "Psycholinguistics",
+        "to": "Psychology"
+      },
+      {
+        "qa_id": "TI-CANON-186",
+        "from": "Psycholinguistics",
+        "to": "Biology"
+      },
+      {
+        "qa_id": "TI-CANON-187",
+        "from": "Psycholinguistics",
+        "to": "Biology"
+      },
+      {
+        "qa_id": "TI-CANON-191",
+        "from": "Psycholinguistics",
+        "to": "Biology"
+      }
+    ],
+    "biology_note": "Four recorded TotalIntellect.si questions moved from Psycholinguistics to Biology: TI-CANON-132 (extraterrestrial and human DNA), TI-CANON-186 and TI-CANON-187 (human lifespan), and TI-CANON-191 (the physiological load of gravity on the human body). No verification question has Biology as its primary subject.",
+    "psychology_note": "One recorded TotalIntellect.si question moved from Psycholinguistics to Psychology: TI-CANON-146 (mind control in the secret space program). No verification question has Psychology as its primary subject. Language, terminology and religion-narrative items stay in Psycholinguistics.",
+    "finance_economics_note": "No verification question and no recorded TotalIntellect.si question has Finance / Economics as its primary subject, so Finance / Economics is 0 and keeps the standard domain-gate placeholder slot. SREF appears in the audited baselines only as a physical/analytical obstruction (SREF dimensional mismatch, SREF closure ambiguity); no SREF-to-finance scalar conversion or financial efficacy boundary check is present among the 132 verification questions or the 220 recorded TotalIntellect.si Q&As. HSPR-T2-021 (exposure kept apart from loss; quoted prices) is a document-evidence governance rule and stays in Logic. HSPR-T3-014 (commercial advantage) is a computational benchmark check and stays in Computational / Super Intelligence (SI). Incidental mentions of finance, banking or economy inside recorded narrative answers were not treated as primary-domain assignments.",
+    "medical_note": "Medical / Intratumoral remains the Conditional / Gated Domain Extension and was not moved into Biology.",
+    "no_fabricated_entries": true,
+    "entries_added": 0,
+    "entries_removed": 0
+  },
+  "sources_checked": [
+    {
+      "path": "/workspace/perfect_math_rev7_audit/REV7_ADVERSARIAL_AUDIT_REPORT.md",
+      "sha256_before": "475f56c263228c2fdbd5966ead7d2259febaad4e062401a52008a38a3d23c556",
+      "sha256_now": "475f56c263228c2fdbd5966ead7d2259febaad4e062401a52008a38a3d23c556",
+      "unchanged": true
+    },
+    {
+      "path": "/workspace/perfect_math_rev8_round2/HEXAD_ROUND2_REV8_AUDIT_REPORT.md",
+      "sha256_before": "424b7a7ceb53dfc3d57c163c89da9e046594ef7d376ce9de2b21c1a0a5f3598a",
+      "sha256_now": "424b7a7ceb53dfc3d57c163c89da9e046594ef7d376ce9de2b21c1a0a5f3598a",
+      "unchanged": true
+    },
+    {
+      "path": "/workspace/perfect_math_rev9_round3/HEXAD_ROUND3_REV9_AUDIT_REPORT.md",
+      "sha256_before": "e2ce0a0a64418d51f60e981fc2d76b077ae8e5c858670e4d49135892e348f3e0",
+      "sha256_now": "e2ce0a0a64418d51f60e981fc2d76b077ae8e5c858670e4d49135892e348f3e0",
+      "unchanged": true
+    },
+    {
+      "path": "/workspace/perfect_math_rev10_round4/HEXAD_ROUND4_REV10_AUDIT_REPORT.md",
+      "sha256_before": "29a29e4297facc8a7b9cce72522a0cbc2d1d198938ab3e22ee7d58eead2f39f3",
+      "sha256_now": "29a29e4297facc8a7b9cce72522a0cbc2d1d198938ab3e22ee7d58eead2f39f3",
+      "unchanged": true
+    },
+    {
+      "path": "/workspace/perfect_math_rev11_round5/HEXAD_ROUND5_REV11_AUDIT_REPORT.md",
+      "sha256_before": "55eb5c57cb46db149cf6b1097161950aaeb3743323d6074224cb151daa65e230",
+      "sha256_now": "55eb5c57cb46db149cf6b1097161950aaeb3743323d6074224cb151daa65e230",
+      "unchanged": true
+    },
+    {
+      "path": "/workspace/perfect_math_rev12_round6/HEXAD_ROUND6_REV12_AUDIT_REPORT.md",
+      "sha256_before": "41636744fd667c4046c2144181b6936c559153bca441185078b7413d04612501",
+      "sha256_now": "41636744fd667c4046c2144181b6936c559153bca441185078b7413d04612501",
+      "unchanged": true
+    },
+    {
+      "path": "/workspace/hexad_spr_2880/claim_register.json",
+      "sha256_before": "76f11ebf65dd8b881dc24f3416ab13e1ca92d39ce3341e889820c60b18c1b59a",
+      "sha256_now": "76f11ebf65dd8b881dc24f3416ab13e1ca92d39ce3341e889820c60b18c1b59a",
+      "unchanged": true
+    },
+    {
+      "path": "/workspace/hexad_spr_2880/contributor_register.json",
+      "sha256_before": "959be77152e018a9e9301ac067e6fcd2e2aaeda3c7807e77ee1709114acc594e",
+      "sha256_now": "959be77152e018a9e9301ac067e6fcd2e2aaeda3c7807e77ee1709114acc594e",
+      "unchanged": true
+    },
+    {
+      "path": "/workspace/hexad_spr_2880/counterexamples.json",
+      "sha256_before": "dc6a978747c3c8539e67943f7c00a2f825dda9d66d7be32d0194427c7600e408",
+      "sha256_now": "dc6a978747c3c8539e67943f7c00a2f825dda9d66d7be32d0194427c7600e408",
+      "unchanged": true
+    },
+    {
+      "path": "/workspace/hexad_spr_2880/differential_comparison.json",
+      "sha256_before": "80457260ba35eaa97db5c7bb0f782588dca9021192dc6187310c82b2830a740d",
+      "sha256_now": "80457260ba35eaa97db5c7bb0f782588dca9021192dc6187310c82b2830a740d",
+      "unchanged": true
+    },
+    {
+      "path": "/workspace/hexad_spr_2880/mutation_test_results.json",
+      "sha256_before": "905ab08f63f066f83d77d3d61150d2a4fd9abdf2c205836967a3efcc7d93c041",
+      "sha256_now": "905ab08f63f066f83d77d3d61150d2a4fd9abdf2c205836967a3efcc7d93c041",
+      "unchanged": true
+    },
+    {
+      "path": "/workspace/hexad_spr_2880/reproducibility_manifest.json",
+      "sha256_before": "3a0d44091b4a982bea0bb1663ffe24e343175340790b1c45541eee38aeed3d01",
+      "sha256_now": "3a0d44091b4a982bea0bb1663ffe24e343175340790b1c45541eee38aeed3d01",
+      "unchanged": true
+    },
+    {
+      "path": "/workspace/hexad_spr_2880/reviewer_01.json",
+      "sha256_before": "013514c23149ce7e3cff7111c7a9787ed85aa2bfa118a99f844cb40f4b49df53",
+      "sha256_now": "013514c23149ce7e3cff7111c7a9787ed85aa2bfa118a99f844cb40f4b49df53",
+      "unchanged": true
+    },
+    {
+      "path": "/workspace/hexad_spr_2880/reviewer_02.json",
+      "sha256_before": "432a58a68756110c16dddb88ba95bedd2c70608cbd5f7a8b21fcd137b8fbbd76",
+      "sha256_now": "432a58a68756110c16dddb88ba95bedd2c70608cbd5f7a8b21fcd137b8fbbd76",
+      "unchanged": true
+    },
+    {
+      "path": "/workspace/hexad_spr_2880/reviewer_03.json",
+      "sha256_before": "8753f2b0c632d9b9024901fe280efb00b3d4d269b0becd23069caae649ff85c8",
+      "sha256_now": "8753f2b0c632d9b9024901fe280efb00b3d4d269b0becd23069caae649ff85c8",
+      "unchanged": true
+    },
+    {
+      "path": "/workspace/hexad_spr_2880/reviewer_04.json",
+      "sha256_before": "b4fe5faac8e5388133a898b4803c091196799a5c090074a20f1b8c5f67ea2913",
+      "sha256_now": "b4fe5faac8e5388133a898b4803c091196799a5c090074a20f1b8c5f67ea2913",
+      "unchanged": true
+    },
+    {
+      "path": "/workspace/hexad_spr_2880/reviewer_05.json",
+      "sha256_before": "4bb076761ccdfa8618453740dfcd6e4dcd7b8384cce6dc278cafe26668fa6ff1",
+      "sha256_now": "4bb076761ccdfa8618453740dfcd6e4dcd7b8384cce6dc278cafe26668fa6ff1",
+      "unchanged": true
+    },
+    {
+      "path": "/workspace/hexad_spr_2880/reviewer_06.json",
+      "sha256_before": "6165372ee79a7aa1f1698da20aa60b916cba56254765ee2da9afd38e688a33bc",
+      "sha256_now": "6165372ee79a7aa1f1698da20aa60b916cba56254765ee2da9afd38e688a33bc",
+      "unchanged": true
+    },
+    {
+      "path": "/workspace/hexad_spr_2880/HEXAD_SPR_2880_CONSOLIDATED_REPORT.md",
+      "sha256_before": "0e96f65148ac9b57bdb3112f2de003575c0973d52c59807f9f18fb45a2f28b10",
+      "sha256_now": "0e96f65148ac9b57bdb3112f2de003575c0973d52c59807f9f18fb45a2f28b10",
+      "unchanged": true
+    },
+    {
+      "path": "/workspace/si_artifact_checker/engine/sicore/cookietush_os/hexad_sweep/spec.py",
+      "sha256_before": "7e521c9b3a473cc77ea4a4310b9122c4e9cc58249e5aa743bd0745e3a1a01203",
+      "sha256_now": "7e521c9b3a473cc77ea4a4310b9122c4e9cc58249e5aa743bd0745e3a1a01203",
+      "unchanged": true
+    },
+    {
+      "path": "/workspace/si_artifact_checker/docs/COOKIETUSH_OS_v2_CANONICAL.md",
+      "sha256_before": "016ea651ab7d54298cb012be22c9f0f8bfffbe0019fcebec8c65dbe9b79347d8",
+      "sha256_now": "016ea651ab7d54298cb012be22c9f0f8bfffbe0019fcebec8c65dbe9b79347d8",
+      "unchanged": true
+    },
+    {
+      "path": "/workspace/si_artifact_checker/docs/HEXAD_BOT_INSTRUCTIONS.md",
+      "sha256_before": "a3c15516d74caf0808a0184dfb1ec58090d586b7b7eb5396689eb4edb05846a3",
+      "sha256_now": "a3c15516d74caf0808a0184dfb1ec58090d586b7b7eb5396689eb4edb05846a3",
+      "unchanged": true
+    },
+    {
+      "path": "/workspace/si_artifact_checker/engine/sicore/admissibility/checks.py",
+      "sha256_before": "191d2ca9fb1e80ebb483531393c79f25859cdc3f86ffb3915d6222fd8eede131",
+      "sha256_now": "191d2ca9fb1e80ebb483531393c79f25859cdc3f86ffb3915d6222fd8eede131",
+      "unchanged": true
+    },
+    {
+      "path": "/workspace/perfect_math_rev13_final_archive/PERFECT_MATH_CCT_SEXA_Dissertation_Strogatz_Kardashev_Revision_13_FINAL_HEXAD.pdf",
+      "sha256_before": "1cc478e5451dac59eef2f165264edaabde4d86122de065d405dbdabe93f99819",
+      "sha256_now": "1cc478e5451dac59eef2f165264edaabde4d86122de065d405dbdabe93f99819",
+      "unchanged": true
+    }
+  ],
+  "all_sources_unchanged": true
+}
