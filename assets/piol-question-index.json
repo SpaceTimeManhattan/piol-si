@@ -79,22 +79,22 @@
    "id": 8,
    "title": "PIOL.si Journal Portal",
    "url": "/#domains",
-   "heading": "11 Core Domains + 1 Gated Extension + 2 Additional Covered Domains",
+   "heading": "11 Core Domains + 1 Gated Extension + 4 Additional Covered Domains",
    "text": "Exact baseline counts from the HEXAD-SPR v1.0 registry (HEXAD-SPR-STANDARD-QA-REGISTRY-v1.0): 352 total Q&As = 132 verification Q&As + 220 TotalIntellect.si Q&As.\n1 | Mathematics | 27 | 10 | 37 | Baseline recorded\n2 | Logic | 46 | 166 | 212 | Baseline recorded\n3 | Physics | 15 | 17 | 32 | Baseline recorded\n4 | Chemistry | 0 | 1 | 1 | Domain-gate placeholder slot; 1 recorded TotalIntellect.si Q&A\n5 | Biology | 0 | 4 | 4 | Domain-gate placeholder slot; 4 recorded TotalIntellect.si Q&As\n6 | Psychology | 0 | 1 | 1 | Domain-gate placeholder slot; 1 recorded TotalIntellect.si Q&A\n7 | Psycholinguistics | 2 | 10 | 12 | Baseline recorded\n8 | Computational / Super Intelligence (SI) | 30 | 0 | 30 | Baseline recorded; 0 recorded TotalIntellect.si Q&As tagged to this domain\n9 | Engineering | 12 | 6 | 18 | Baseline recorded\n10 | Finance / Economics | 0 | 0 | 0 | Domain-gate placeholder slot for future manuscripts\n11 | Philosophy | 0 | 5 | 5 | Domain-gate placeholder slot; 5 recorded TotalIntellect.si Q&As\n | Total (11 core domains) | 132 | 220 | 352 |"
   },
   {
    "id": 9,
    "title": "PIOL.si Journal Portal",
    "url": "/#domains",
-   "heading": "11 Core Domains + 1 Gated Extension + 2 Additional Covered Domains",
-   "text": "Ext. | Medical / Intratumoral GATED | 0 | 0 | 0 | Conditional / Gated Domain Extension, contingent on the BepiColombo empirical verification gate; not a core domain and not counted in the 352.\nAdd. | Architecture | 0 | 0 | 0 | Additional domain covered by PIOLCJC; open for future manuscripts; not part of the HEXAD-SPR v1.0 11-domain baseline and not counted in the 352.\nAdd. | Metallurgy | 0 | 0 | 0 | Additional domain covered by PIOLCJC; open for future manuscripts; not part of the HEXAD-SPR v1.0 11-domain baseline and not counted in the 352.\nSource: HEXAD_SPR_STANDARD_QA_REGISTRY.json, eleven_domain_interdomain_matrix. A placeholder slot means the domain is open for future manuscripts; it does not mean the domain was checked and found empty of merit.\nMedical / Intratumoral (EXT-MED-INTRATUMORAL) is GATED, contingent on the BepiColombo empirical verification gate. No Medical / Intratumoral claim may be presented as unlocked, empirically verified, clinically validated or physically validated before that gate is passed."
+   "heading": "11 Core Domains + 1 Gated Extension + 4 Additional Covered Domains",
+   "text": "Ext. | Medical / Intratumoral GATED | 0 | 0 | 0 | Conditional / Gated Domain Extension, contingent on the BepiColombo empirical verification gate; not a core domain and not counted in the 352.\nAdd. | Architecture | 0 | 0 | 0 | Additional domain covered by PIOLCJC; open for future manuscripts; not part of the HEXAD-SPR v1.0 11-domain baseline and not counted in the 352.\nAdd. | Metallurgy | 0 | 0 | 0 | Additional domain covered by PIOLCJC; open for future manuscripts; not part of the HEXAD-SPR v1.0 11-domain baseline and not counted in the 352.\nAdd. | Advanced Aerospace & Terraforming | 0 | 0 | 0 | Additional domain covered by PIOLCJC; open for future manuscripts; not part of the HEXAD-SPR v1.0 11-domain baseline and not counted in the 352.\nAdd. | Medical | 0 | 0 | 0 | Additional domain covered by PIOLCJC; open for future manuscripts; not part of the HEXAD-SPR v1.0 11-domain baseline and not counted in the 352.\nSource: HEXAD_SPR_STANDARD_QA_REGISTRY.json, eleven_domain_interdomain_matrix. A placeholder slot means the domain is open for future manuscripts; it does not mean the domain was checked and found empty of merit.\nMedical / Intratumoral (EXT-MED-INTRATUMORAL) is GATED, contingent on the BepiColombo empirical verification gate. No Medical / Intratumoral claim may be presented as unlocked, empirically verified, clinically validated or physically validated before that gate is passed."
   },
   {
    "id": 10,
    "title": "PIOL.si Journal Portal",
    "url": "/#domains",
-   "heading": "11 Core Domains + 1 Gated Extension + 2 Additional Covered Domains",
-   "text": "Verification questions by complexity tier: Tier 1 Packaging, Integrity & Replay 28; Tier 2 Claim Governance, Regressions & Role Separation 44; Tier 3 Algorithmic, Benchmark, Security & Mutation Stress Tests 14; Tier 4 Deep Mathematics, Formal Proofs & Physics/Empirical Boundaries 46; total 132.\nArchitecture and Metallurgy are additional domains covered by PIOLCJC. They are open for future manuscripts and are listed separately from the HEXAD-SPR v1.0 11-domain baseline, so they are not counted in the 352."
+   "heading": "11 Core Domains + 1 Gated Extension + 4 Additional Covered Domains",
+   "text": "Verification questions by complexity tier: Tier 1 Packaging, Integrity & Replay 28; Tier 2 Claim Governance, Regressions & Role Separation 44; Tier 3 Algorithmic, Benchmark, Security & Mutation Stress Tests 14; Tier 4 Deep Mathematics, Formal Proofs & Physics/Empirical Boundaries 46; total 132.\nArchitecture, Metallurgy, Advanced Aerospace & Terraforming, and Medical are additional domains covered by PIOLCJC. They are open for future manuscripts and are listed separately from the HEXAD-SPR v1.0 11-domain baseline, so they are not counted in the 352."
   },
   {
    "id": 11,
@@ -290,14 +290,14 @@
    "title": "HEXAD-SPR v1.0",
    "url": "/vol1/hexad-spr-v1/#domains",
    "heading": "11-Domain Breakdown (352 Q&As)",
-   "text": "Add. | Architecture | 0 | 0 | 0 | Additional domain covered by PIOLCJC; open for future manuscripts; not part of the HEXAD-SPR v1.0 11-domain baseline and not counted in the 352.\nAdd. | Metallurgy | 0 | 0 | 0 | Additional domain covered by PIOLCJC; open for future manuscripts; not part of the HEXAD-SPR v1.0 11-domain baseline and not counted in the 352.\nExact counts from HEXAD_SPR_STANDARD_QA_REGISTRY.json (eleven_domain_interdomain_matrix): 132 verification Q&As + 220 TotalIntellect.si Q&As = 352.\nVerification questions by complexity tier: Tier 1 Packaging, Integrity & Replay 28; Tier 2 Claim Governance, Regressions & Role Separation 44; Tier 3 Algorithmic, Benchmark, Security & Mutation Stress Tests 14; Tier 4 Deep Mathematics, Formal Proofs & Physics/Empirical Boundaries 46; total 132. By evidence class: EXHAUSTIVE_FINITE 51; ASSERTION 55; NUMERICAL 8; FORMAL_PROOF 16; EMPIRICAL 2.\nAll 132 verification questions are tagged Track 1 SYNTHETIC_VERIFIED and Track 2 AWAITING_HUMAN_REVIEW."
+   "text": "Add. | Architecture | 0 | 0 | 0 | Additional domain covered by PIOLCJC; open for future manuscripts; not part of the HEXAD-SPR v1.0 11-domain baseline and not counted in the 352.\nAdd. | Metallurgy | 0 | 0 | 0 | Additional domain covered by PIOLCJC; open for future manuscripts; not part of the HEXAD-SPR v1.0 11-domain baseline and not counted in the 352.\nAdd. | Advanced Aerospace & Terraforming | 0 | 0 | 0 | Additional domain covered by PIOLCJC; open for future manuscripts; not part of the HEXAD-SPR v1.0 11-domain baseline and not counted in the 352.\nAdd. | Medical | 0 | 0 | 0 | Additional domain covered by PIOLCJC; open for future manuscripts; not part of the HEXAD-SPR v1.0 11-domain baseline and not counted in the 352.\nExact counts from HEXAD_SPR_STANDARD_QA_REGISTRY.json (eleven_domain_interdomain_matrix): 132 verification Q&As + 220 TotalIntellect.si Q&As = 352.\nVerification questions by complexity tier: Tier 1 Packaging, Integrity & Replay 28; Tier 2 Claim Governance, Regressions & Role Separation 44; Tier 3 Algorithmic, Benchmark, Security & Mutation Stress Tests 14; Tier 4 Deep Mathematics, Formal Proofs & Physics/Empirical Boundaries 46; total 132. By evidence class: EXHAUSTIVE_FINITE 51; ASSERTION 55; NUMERICAL 8; FORMAL_PROOF 16; EMPIRICAL 2.\nAll 132 verification questions are tagged Track 1 SYNTHETIC_VERIFIED and Track 2 AWAITING_HUMAN_REVIEW."
   },
   {
    "id": 39,
    "title": "HEXAD-SPR v1.0",
    "url": "/vol1/hexad-spr-v1/#domains",
    "heading": "11-Domain Breakdown (352 Q&As)",
-   "text": "Architecture and Metallurgy are additional domains covered by PIOLCJC. They are open for future manuscripts and are listed separately from the HEXAD-SPR v1.0 11-domain baseline, so they are not counted in the 352."
+   "text": "Architecture, Metallurgy, Advanced Aerospace & Terraforming, and Medical are additional domains covered by PIOLCJC. They are open for future manuscripts and are listed separately from the HEXAD-SPR v1.0 11-domain baseline, so they are not counted in the 352."
   },
   {
    "id": 40,
@@ -332,7 +332,7 @@
    "title": "Publication Ethics, Corrections & Retraction Policy",
    "url": "/policies/ethics/#independence",
    "heading": "1. Editorial Independence & Scope",
-   "text": "No submission is desk-rejected solely for crossing disciplinary boundaries. PIOLCJC considers research across the eleven core domains and the conditional extension described in HEXAD-SPR v1.0, together with the additional covered domains Architecture and Metallurgy. A PIOLCJC publication is never described as acceptance or peer review by an external journal."
+   "text": "No submission is desk-rejected solely for crossing disciplinary boundaries. PIOLCJC considers research across the eleven core domains and the conditional extension described in HEXAD-SPR v1.0, together with the additional covered domains Architecture, Metallurgy, Advanced Aerospace & Terraforming, and Medical. A PIOLCJC publication is never described as acceptance or peer review by an external journal."
   },
   {
    "id": 45,

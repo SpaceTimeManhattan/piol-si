@@ -115,7 +115,7 @@
       if (/hexad[ -]?spr/.test(q) && !/two[ -]track/.test(q) && p.url === "/vol1/hexad-spr-v1/#abstract") score += 12;
       if (/archival|sealing|encryption/.test(q) && p.url === "/#archival-sealing" && p.heading === "Archival Sealing & Integrity") score += 10;
       if (/submit|submission/.test(q) && p.heading === "How to submit a paper") score += 5;
-      if (/architecture|metallurgy/.test(q) && p.heading.includes("Domains") && /Architecture and Metallurgy are additional/.test(p.text)) score += 8;
+      if (/architecture|metallurgy|terraforming|medical/.test(q) && p.heading.includes("Domains") && /Architecture, Metallurgy, Advanced Aerospace & Terraforming, and Medical are additional/.test(p.text)) score += 8;
       return {p, score, coverage};
     }).filter(x => x.score > 0 && (x.coverage >= 0.5 || (query.length >= 5 && x.coverage >= 0.4)));
     scored.sort((a, b) => b.score - a.score || a.p.id - b.p.id);
